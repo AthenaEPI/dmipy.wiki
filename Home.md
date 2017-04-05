@@ -26,6 +26,3 @@ Explicit microstructure models to be included:
 - [ ] Ball and Rackets (Ball and Bingham distribution of Sticks)
 - [ ] Axcaliber (with regular and restricted zeppelin alla Novikov)
 - [ ] ActiveAx.
-
-- AxCaliber (with and without restricted zeppelin)
-- 
