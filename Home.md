@@ -14,7 +14,7 @@ To code biophysical models:
 - [x] All intra-axonal models
 - [x] Gamma Distribution
 - [ ] Extra-Axonal models still restricted zeppelin and Tensor
-- [ ] Distribution models still Bingham and Matrix-Variate (Scherrer)
+- [ ] Distribution models still Matrix-Variate (Scherrer)
 - [ ] Can spherical harmonics be fitted as a distribution in the optimizer? (as a non-parametric density)
 
 Explicit microstructure models to be included (only single bundle, no crossings yet):
