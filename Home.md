@@ -30,7 +30,7 @@ Explicit microstructure models to be included (only single bundle, no crossings 
 - [ ] ActiveAx.
 
 Biophysical Model illustrations to be included:
-- [ ] Illustration of Watson and Bingham (reproduction of Figure in Tariq et al. (2016))
+- [x] Illustration of Watson and Bingham (reproduction of Figure in Tariq et al. (2016))
 - [x] Reproduction of Barshir paper with cylinder models (but needs more documentation and including legends in the figures etc.)
 - [ ] Illustration Gamma distribution of cylinders
 
