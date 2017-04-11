@@ -19,12 +19,12 @@ To code biophysical models:
 
 Explicit microstructure models to be included (only single bundle, no crossings yet):
 - [ ] NODDI (using fast exchange as in the paper)
-- [ ] NODDI (using slow exchange as kaaden et al. [2016] suggests)
+- [x] NODDI (using slow exchange as kaaden et al. [2016] suggests)
 - [ ] NODDI Bingham fast and slow exchange.
-- [ ] Multi-compartment spherical mean technique
+- [x] Multi-compartment spherical mean technique
 - [ ] DIAMOND (only one matrix-variate compartment with stick and ball)
 - [ ] Apparent Fiber Density example using dipy CSD implementation
-- [ ] Ball and Stick
+- [x] Ball and Stick
 - [ ] Ball and Rackets (Ball and Bingham distribution of Sticks)
 - [ ] Axcaliber (with regular and restricted zeppelin alla Novikov)
 - [ ] ActiveAx.
