@@ -9,6 +9,7 @@ TODO:
 
 Bugs to resolve:
 - [ ] Normalization of Bingham distribution: hypergeometric function for Bingham distribution needs to take a matrix argument, but does it element-wise. Bingham is currently wrongly normalized.
+- [ ] How to use relative paths inside the package (for example to the gradient schemes folder)
 
 To code biophysical models:
 - [x] All intra-axonal models
