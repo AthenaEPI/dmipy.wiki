@@ -2,7 +2,7 @@ Welcome to the microstruktur wiki!
 
 TODO for Demian Tomorrow:
 - [ ] Figure out if there is a better way to scale the diffusivity for the toolbox.
-- [ ] Illustrate in the Succinct example how to properly fix a parameter to some value in the parameter_links. I've been hacking but it looks ugly.
+- [x] Illustrate in the Succinct example how to properly fix a parameter to some value in the parameter_links. I've been hacking but it looks ugly.
 - [ ] I'm now generating AxCaliber (perpendicular) data with camino. I want to use your previous code at the bottom of three_dimensional_models to make axcaliber-type models (e.g. gamma-distributed set of cylinders of some model and a ball). How can we combine your q/Delta/delta-based models with the b-value-based models? Can you make a simple example where you make a simple axcaliber model using the toolbox?
 - [ ] Unify pore length measures across models. (related to the one above)
 - [ ] Unify the use of Delta or tau in the parameter set. (related to the one above)
