@@ -6,7 +6,7 @@ TODO for Demian Tomorrow:
 - [ ] I'm now generating AxCaliber (perpendicular) data with camino. I want to use your previous code at the bottom of three_dimensional_models to make axcaliber-type models (e.g. gamma-distributed set of cylinders of some model and a ball). How can we combine your q/Delta/delta-based models with the b-value-based models? Can you make a simple example where you make a simple axcaliber model using the toolbox?
 - [ ] Unify pore length measures across models. (related to the one above)
 - [ ] Unify the use of Delta or tau in the parameter set. (related to the one above)
-- [ ] Why do the data files that I upload include in the project not move to the pkg folder on my computer when I do the python setup.py install? If that works I can make all the example relative so they function.
+- [x] Why do the data files that I upload include in the project not move to the pkg folder on my computer when I do the python setup.py install? If that works I can make all the example relative so they function.
 
 Bugs to resolve:
 
