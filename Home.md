@@ -3,8 +3,7 @@ Welcome to the microstruktur wiki!
 Issues for first release:
 - [ ] Scaling issue between diffusivity/diameter/volume fractions for optimization. Is there a better way?
 - [ ] How to organize the documentation?
-- [ ] Test: Callaghan cylinder Delta -> inf results in Soderman. But Delta -> 0 does not result in Gaussian... Why?
-- [ ] Test: VanGelderen cylinder (gaussian phase). How to test boundary cases?
+- [ ] Test: Boundary cases of Callaghan and VanGelderen cylinder (gaussian phase). How to test boundary cases?
 - [ ] Test: Gamma Distributed cylinders.
 - [ ] Implement E1 3D Tensor Model.
 
