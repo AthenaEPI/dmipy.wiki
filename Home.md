@@ -1,23 +1,21 @@
 Welcome to the microstruktur wiki!
 
-Questions for Demian:
-- [ ] Figure out if there is a better way to scale the diffusivity for the toolbox.
-- [ ] Can a microstructure model give a Jacobian_function() in the same way the objective_function() is given?
+Issues for first release:
+- [ ] Scaling issue between diffusivity/diameter/volume fractions for optimization. Is there a better way?
+- [ ] How to organize the documentation?
+- [ ] Test: Callaghan cylinder Delta -> inf results in Soderman. But Delta -> 0 does not result in Gaussian... Why?
+- [ ] Test: VanGelderen cylinder (gaussian phase). How to test boundary cases?
+- [ ] Test: Gamma Distributed cylinders.
+- [ ] Implement E1 3D Tensor Model.
 
-Bugs to resolve:
-- [ ] Normalization of Bingham distribution: hypergeometric function for Bingham distribution needs to take a matrix argument, but does it element-wise. Bingham is currently wrongly normalized.
-
-To code biophysical models:
-- [ ] Tensor model
-- [ ] Distribution models still Matrix-Variate (Scherrer)
-- [ ] Implement DD1 gamma distributions with the 3 cylinder models. (9 more classes to include all the combinations with bingham watson)
-- [ ] Can spherical harmonics be fitted as a distribution in the optimizer? (as a non-parametric density)
+Issues for later release:
+- [ ] Analytic gradients in optimization. Can the objective function also pass the Jacobian if analytic gradients are available?
+- [ ] Bingham is currently normalized using spherical mean instead of analytically. The usual hypergeometric function for Bingham distribution needs to take a matrix argument, but does it element-wise.
+- [ ] When fitting data, reducing chance of local minima by first finding mu with a simple zeppelin fit, which is then used in the more complicated model in the x0 parameter_vector.
+- [ ] one_dimensional_models module to simply make 1D or 1D+t AxCaliber models.
+- [ ] Implement Matrix-Variate Distribution models and DIAMOND (Scherrer).
+- [ ] Implement Spherical harmonics as a non-parametric density for micro-environments.
 
 Microstructure models to be included:
-- [ ] NODDI-Watson and Bingham using fast exchange as by zhang.
-- [ ] DIAMOND (only one matrix-variate compartment with stick and ball)
 - [ ] Axcaliber (with regular and restricted zeppelin alla Novikov)
 - [ ] ActiveAx.
-
-Biophysical Model illustrations to be included:
-- [ ] Illustration Gamma distribution of cylinders
