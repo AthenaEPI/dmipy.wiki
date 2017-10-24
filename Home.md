@@ -1,10 +1,9 @@
 Welcome to the microstruktur wiki!
 
 Issues for first release:
-- [ ] Scaling issue between diffusivity/diameter/volume fractions for optimization. Is there a better way?
 - [ ] How to organize the documentation?
 - [ ] Test: What is the restricted boundary case for VanGelderen cylinder (gaussian phase)?
-- [ ] Implement E1 3D Tensor Model.
+- [ ] Implement E1 3D Tensor Model...
 
 Issues for later release:
 - [ ] Analytic gradients in optimization. Can the objective function also pass the Jacobian if analytic gradients are available?
