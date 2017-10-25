@@ -4,7 +4,7 @@ Issues for first release:
 - [ ] How to organize the documentation?
 - [ ] Test: What is the restricted boundary case for VanGelderen cylinder (gaussian phase)?
 - [ ] I5MultipleCorrelationFunctionApproximation as fifth cylinder model.
-- [ ] simulate_signal() function using x0 as in the fit function.
+- [ ] Complete tutorial
 - [ ] Implement E1 3D Tensor Model...
 
 Issues for later release:
