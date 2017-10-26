@@ -10,7 +10,7 @@ Issues for first release:
 Issues for later release:
 - [ ] Analytic gradients in optimization. Can the objective function also pass the Jacobian if analytic gradients are available?
 - [ ] Speed up fitting using multi-core processing with multi_processing module.
-- [ ] Bingham is currently normalized using spherical mean instead of analytically. The usual hypergeometric function for Bingham distribution needs to take a matrix argument, but does it element-wise.
+- [ ] Bingham is currently normalized using spherical mean instead of analytically. The implementation of the generalized hyperconfluent function of Matrix argument is required, see http://www-math.mit.edu/~plamen/files/hyper.pdf. This is also of consequence for closed form watson/bingham dispersed stick implementations, see Appendix A in https://sci-hub.io/10.1016/j.neuroimage.2012.01.056.
 - [ ] one_dimensional_models module to simply make 1D or 1D+t AxCaliber models.
 - [ ] Implement Matrix-Variate Distribution models and DIAMOND (Scherrer).
 - [ ] Implement Spherical harmonics as a non-parametric density for micro-environments.
