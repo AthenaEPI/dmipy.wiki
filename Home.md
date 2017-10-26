@@ -5,7 +5,7 @@ Issues for first release:
 - [ ] Test: What is the restricted boundary case for VanGelderen cylinder (gaussian phase)?
 - [ ] I5MultipleCorrelationFunctionApproximation as fifth cylinder model.
 - [ ] Complete tutorial
-- [ ] Implement E1 3D Tensor Model...
+- [ ] reorganize python files.. everything under signal models is not very intuitive.
 
 Issues for later release:
 - [ ] Analytic gradients in optimization. Can the objective function also pass the Jacobian if analytic gradients are available?
