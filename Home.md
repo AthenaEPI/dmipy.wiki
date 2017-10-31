@@ -3,8 +3,8 @@ Welcome to the microstruktur wiki!
 Issues for first release:
 - [ ] How to organize the documentation?
 - [ ] Test: What is the restricted boundary case for VanGelderen cylinder (gaussian phase)?
+- [ ] How to nicely set a model parameter to just a value?
 - [ ] I5MultipleCorrelationFunctionApproximation as fifth cylinder model.
-- [ ] Complete tutorial
 - [ ] reorganize python files.. everything under signal models is not very intuitive.
 
 Issues for later release:
