@@ -5,11 +5,10 @@ Issues for first release:
 - [ ] How to nicely set a model parameter to just a value?
 - [ ] I5MultipleCorrelationFunctionApproximation as fifth cylinder model.
 - [ ] reorganize python files.. everything under signal models is not very intuitive.
-- [ ] get a nicer name...
 - [ ] nice 1 slice of multishell dataset to illustrate 
 - [ ] Put Demian's Sphere (the van gelderen approximzation) code into toolbox as S1 or something...
 - [ ] Complete examples of previously proposed models.
-- [ ] Instead of returning the parameter vector when fitting, return a FittedMicrostructureModel class that allows .signal(mipy_gtab), .odf(dipy_sphere) and .fod(dipy_sphere). Allows to visually inspect the orientations and dispersion of a fitted dataset, instead of just bland numbers.
+- [ ] Instead of returning the parameter vector when fitting, return a FittedMicrostructureModel class that allows .signal(mipy_gtab) and .fod(dipy_sphere), as well as Akaike Information Criterion (AIC) and Bayesian information criterion (BIC). Output of fod() should be directly the input for the fvtk visualizer.
 
 Issues for later release:
 - [ ] Analytic gradients in optimization. Can the objective function also pass the Jacobian if analytic gradients are available?
