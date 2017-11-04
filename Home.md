@@ -9,6 +9,8 @@ Issues for first release:
 - [ ] Put Demian's Sphere (the van gelderen approximzation) code into toolbox as S1 or something...
 - [ ] Complete examples of previously proposed models.
 - [ ] Instead of returning the parameter vector when fitting, return a FittedMicrostructureModel class that allows .signal(mipy_gtab) and .fod(dipy_sphere), as well as Akaike Information Criterion (AIC) and Bayesian information criterion (BIC). Output of fod() should be directly the input for the fvtk visualizer.
+- [ ] add brute force optimization to find good starting parameters for gradient-based optimization
+- [ ] Implement recent MIX optimization. Sources: [Research paper](https://escholarship.org/uc/item/9mr5b7ww), [matlab code](http://www.cmrr.umn.edu/downloads/mix/), and [current pull request for MIX in dipy](https://github.com/nipy/dipy/pull/1343). The optimization is now only proposed and implemented for specific models, but having this for our completely customizable model approach would be perfect.
 
 Issues for later release:
 - [ ] Analytic gradients in optimization. Can the objective function also pass the Jacobian if analytic gradients are available?
