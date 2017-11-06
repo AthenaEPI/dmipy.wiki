@@ -3,6 +3,7 @@ Welcome to the microstruktur wiki!
 Demian Level Issues:
 - [ ] CRITICAL BUG: adding two of the same models into a microstructure model makes it impossible to for the two models to have different parameters. Specifically, the _inverted_parameter_map that is created on line 383 in three_dimensional_models then has the same keys in the dictionary for both models, which overwrites to the last model in the list.
 - [ ] When fitting N-dimensional data, implement something like dipy's MultiVoxelFit, which returns a CalleableArray Fit class containing the fitted parameters etc. Important difference with dipy is that I want to have the *multi_processing* module baked into the MultiVoxelFit class.
+- [ ] Somehow Paramater fixing needs to be different than parameter linking. It's now impossible to simultaneously impose tortuosity and fix the parallel diffusivity of a Stick/Zeppelin model (as in NODDI) without having to hack it in an ugly way.
 
 Rutger Level Issues:
 - [ ] implement standard functions like .predict(mipy_gtab) and .fod(dipy_sphere), as well as Akaike Information Criterion (AIC) and Bayesian information criterion (BIC). 
