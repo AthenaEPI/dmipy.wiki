@@ -1,6 +1,7 @@
 Welcome to the microstruktur wiki!
 
 Issues for first release:
+- [ ] CRITICAL BUG: adding two of the same models into a microstructure model makes it impossible to for the two models to have different parameters. Specifically, the _inverted_parameter_map that is created on line 383 then has the same keys in the dictionary for both models, which overwrites to the last model in the list.
 - [ ] Test: What is the restricted boundary case for VanGelderen cylinder (gaussian phase)?
 - [ ] How to nicely set a model parameter to just a value?
 - [ ] I5MultipleCorrelationFunctionApproximation as fifth cylinder model.
