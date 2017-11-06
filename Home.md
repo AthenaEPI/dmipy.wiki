@@ -1,25 +1,23 @@
 Welcome to the microstruktur wiki!
 
-Issues for first release:
+High priority issues:
 - [ ] CRITICAL BUG: adding two of the same models into a microstructure model makes it impossible to for the two models to have different parameters. Specifically, the _inverted_parameter_map that is created on line 383 then has the same keys in the dictionary for both models, which overwrites to the last model in the list.
-- [ ] Test: What is the restricted boundary case for VanGelderen cylinder (gaussian phase)?
+- [ ] When fitting N-dimensional data, implement something like dipy's MultiVoxelFit, which returns a CalleableArray Fit class containing the fitted parameters etc. Important difference with dipy is that I want to have the *multi_processing* module baked into the MultiVoxelFit class.
+- [ ] From the MultiVoxelFit class implement standard functions like .predict(mipy_gtab) and .fod(dipy_sphere), as well as Akaike Information Criterion (AIC) and Bayesian information criterion (BIC). 
+- [ ] Implement MIX optimization that does not require initial condition and finds global minimum. Sources: [Research paper](https://escholarship.org/uc/item/9mr5b7ww), [matlab code](http://www.cmrr.umn.edu/downloads/mix/), and [current pull request for MIX in dipy](https://github.com/nipy/dipy/pull/1343). The optimization is now only proposed and implemented for specific models, but having this for our completely customizable model approach would be perfect.
+- [ ] add brute force optimization to find good starting parameters for gradient-based optimization.
 - [ ] How to nicely set a model parameter to just a value?
+
+Low priority issues:
+- [ ] Test: What is the restricted boundary case for VanGelderen cylinder (gaussian phase)?
 - [ ] I5MultipleCorrelationFunctionApproximation as fifth cylinder model.
 - [ ] reorganize python files.. everything under signal models is not very intuitive.
 - [ ] nice 1 slice of multishell dataset to illustrate 
 - [ ] Put Demian's Sphere (the van gelderen approximzation) code into toolbox as S1 or something...
 - [ ] Complete examples of previously proposed models.
-- [ ] Instead of returning the parameter vector when fitting, return a FittedMicrostructureModel class that allows .signal(mipy_gtab) and .fod(dipy_sphere), as well as Akaike Information Criterion (AIC) and Bayesian information criterion (BIC). Output of fod() should be directly the input for the fvtk visualizer.
-- [ ] add brute force optimization to find good starting parameters for gradient-based optimization
-- [ ] Implement recent MIX optimization. Sources: [Research paper](https://escholarship.org/uc/item/9mr5b7ww), [matlab code](http://www.cmrr.umn.edu/downloads/mix/), and [current pull request for MIX in dipy](https://github.com/nipy/dipy/pull/1343). The optimization is now only proposed and implemented for specific models, but having this for our completely customizable model approach would be perfect.
 
-Issues for later release:
+Issues for later:
 - [ ] Analytic gradients in optimization. Can the objective function also pass the Jacobian if analytic gradients are available?
-- [ ] Speed up fitting using multi-core processing with multi_processing module.
 - [ ] Bingham is currently normalized using spherical mean instead of analytically. The implementation of the generalized hyperconfluent function of Matrix argument is required, see http://www-math.mit.edu/~plamen/files/hyper.pdf. This is also of consequence for closed form watson/bingham dispersed stick implementations, see Appendix A in https://sci-hub.io/10.1016/j.neuroimage.2012.01.056.
 - [ ] Implement Matrix-Variate Distribution models and DIAMOND (Scherrer).
 - [ ] Implement Spherical harmonics as a non-parametric density for micro-environments.
-
-Microstructure models to be included:
-- [ ] Axcaliber (with regular and restricted zeppelin alla Novikov)
-- [ ] ActiveAx.
