@@ -7,7 +7,7 @@ Demian Level Issues:
 
 Rutger Level Issues:
 - [ ] implement standard functions like .predict(mipy_gtab) and .fod(dipy_sphere), as well as Akaike Information Criterion (AIC) and Bayesian information criterion (BIC). 
-- [ ] Implement MIX optimization that does not require initial condition and finds global minimum. Sources: [Research paper](https://escholarship.org/uc/item/9mr5b7ww), [matlab code](http://www.cmrr.umn.edu/downloads/mix/), and [current pull request for MIX in dipy](https://github.com/nipy/dipy/pull/1343). The optimization is now only proposed and implemented for specific models, but having this for our completely customizable model approach would be perfect.
+- [ ] Implement MIX optimization that does not require initial condition and finds global minimum. Sources: [Research paper](https://escholarship.org/uc/item/9mr5b7ww), [matlab code](http://www.cmrr.umn.edu/downloads/mix/), and [current pull request for MIX in dipy](https://github.com/nipy/dipy/pull/1343). Is the estimation of linear parameters influenced by tortuosity? does it require a filter for tortuosity for the first GE optimization?
 - [ ] add brute force optimization to find good starting parameters for gradient-based optimization.
 
 Low priority issues:
