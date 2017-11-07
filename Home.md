@@ -17,6 +17,7 @@ Low priority issues:
 - [ ] nice 1 slice of multishell dataset to illustrate 
 - [ ] Put Demian's Sphere (the van gelderen approximzation) code into toolbox as S1 or something...
 - [ ] Complete examples of previously proposed models.
+- [ ] Function that outputs the latex equation of the combined microstructure model. Could be useful to check if the links have been made correctly..
 
 Issues for later:
 - [ ] Analytic gradients in optimization. Can the objective function also pass the Jacobian if analytic gradients are available?
