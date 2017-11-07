@@ -6,7 +6,7 @@ Critical Framework Issues:
 
 Feature Level Issues:
 - [ ] implement standard functions like .predict(mipy_gtab) and .fod(dipy_sphere), as well as Akaike Information Criterion (AIC) and Bayesian information criterion (BIC). 
-- [ ] Implement MIX optimization that does not require initial condition and finds global minimum. Sources: [Research paper](https://escholarship.org/uc/item/9mr5b7ww), [matlab code](http://www.cmrr.umn.edu/downloads/mix/), and [current pull request for MIX in dipy](https://github.com/nipy/dipy/pull/1343). Is the estimation of linear parameters influenced by tortuosity? does it require a filter for tortuosity for the first GE optimization?
+- [ ] Is the MIX estimation of linear parameters influenced by tortuosity?
 - [ ] add brute force optimization to find good starting parameters for gradient-based optimization.
 - [ ] Somehow Paramater fixing needs to be different than parameter linking. It's now impossible to simultaneously impose tortuosity and fix the parallel diffusivity of a Stick/Zeppelin model (as in NODDI) without having to hack it in an ugly way.
 
