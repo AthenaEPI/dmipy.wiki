@@ -18,6 +18,7 @@ Low priority issues:
 - [ ] Put Demian's Sphere (the van gelderen approximzation) code into toolbox as S1 or something...
 - [ ] Complete examples of previously proposed models.
 - [ ] Function that outputs the latex equation of the combined microstructure model. Could be useful to check if the links have been made correctly..
+- [ ] speed up estimation of spherical harmonics bingham / watson. Sphere function can be precomputed and spherical harmonics order can be dependent on concentration.
 
 Issues for later:
 - [ ] Analytic gradients in optimization. Can the objective function also pass the Jacobian if analytic gradients are available?
