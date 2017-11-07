@@ -2,6 +2,7 @@ Welcome to the microstruktur wiki!
 
 Demian Level Issues:
 - [ ] CRITICAL BUG: adding two of the same models into a microstructure model makes it impossible to for the two models to have different parameters. Specifically, the _inverted_parameter_map that is created on line 383 in three_dimensional_models then has the same keys in the dictionary for both models, which overwrites to the last model in the list.
+- [ ] CRITICAL BUG: When using more than 2 models the volume fractions are not adding up correctly. Easiest way to see this is that B0 values aren't 1 when simulating data, and its value varies when putting different fractions. 
 - [ ] To improve familiarity for dipy users we need something like dipy's MultiVoxelFit that returns a CalleableArray Fit class containing the fitted parameters etc per voxel. But, to save time, how can we automatically bake the *multi_processing* module into the voxel-wise fitting?
 
 Rutger Level Issues:
