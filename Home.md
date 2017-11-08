@@ -1,7 +1,7 @@
 Welcome to the microstruktur wiki!
 
 Critical Framework Issues:
-- [ ] CRITICAL BUG: adding two of the same models into a microstructure model makes it impossible to for the two models to have different parameters. Specifically, the _inverted_parameter_map that is created on line 383 in three_dimensional_models then has the same keys in the dictionary for both models, which overwrites to the last model in the list.
+- [ ] CRITICAL BUG: adding two of the same models into a microstructure model makes it impossible to for the two models to have different parameters. Specifically, the _inverted_parameter_map that is created on line 460 in three_dimensional_models then has the same keys in the dictionary for both models, which overwrites to the last model in the list.
 - [ ] To improve familiarity for dipy users we need something like dipy's MultiVoxelFit that returns a CalleableArray Fit class containing the fitted parameters etc per voxel. But, to save time, how can we automatically bake the *multi_processing* module into the voxel-wise fitting?
 
 Feature Level Issues:
