@@ -10,6 +10,9 @@ Feature Level Issues:
 - [ ] add brute force optimization to find good starting parameters for gradient-based optimization.
 - [ ] Somehow Paramater fixing needs to be different than parameter linking. It's now impossible to simultaneously impose tortuosity and fix the parallel diffusivity of a Stick/Zeppelin model (as in NODDI) without having to hack it in an ugly way.
 
+Publication Issues:
+- [ ] How to get mipy into nipy?
+
 Low priority issues:
 - [ ] Test: What is the restricted boundary case for VanGelderen cylinder (gaussian phase)?
 - [ ] I5MultipleCorrelationFunctionApproximation as fifth cylinder model.
