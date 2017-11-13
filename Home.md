@@ -6,6 +6,7 @@ Critical Framework Issues:
 Feature Level Issues:
 - [ ] implement standard functions like .predict(mipy_gtab) and .fod(dipy_sphere), as well as Akaike Information Criterion (AIC) and Bayesian information criterion (BIC). 
 - [ ] Implement sparse dictionary fitting using http://spams-devel.gforge.inria.fr/ as in AMICO.
+- [ ] optional package
 - [ ] Peaks from fitted model parameters.
 - [ ] deep q-space learning Golkov et al.
 - [ ] Is the MIX estimation of linear parameters influenced by tortuosity?
