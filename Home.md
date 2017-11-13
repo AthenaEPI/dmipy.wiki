@@ -16,7 +16,6 @@ Publication Issues:
 Low priority issues:
 - [ ] Test: What is the restricted boundary case for VanGelderen cylinder (gaussian phase)?
 - [ ] I5MultipleCorrelationFunctionApproximation as fifth cylinder model.
-- [ ] reorganize python files.. everything under signal models is not very intuitive.
 - [ ] nice 1 slice of multishell dataset to illustrate 
 - [ ] Put Demian's Sphere (the van gelderen approximzation) code into toolbox as S1 or something...
 - [ ] Complete examples of previously proposed models.
