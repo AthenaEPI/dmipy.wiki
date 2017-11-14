@@ -1,17 +1,18 @@
 Welcome to the microstruktur wiki!
 
-Critical Framework Issues:
+Framework Issues:
 - [ ] To improve familiarity for dipy users we need something like dipy's MultiVoxelFit that returns a CalleableArray Fit class containing the fitted parameters etc per voxel. But, to save time, how can we automatically bake the *multi_processing* module into the voxel-wise fitting?
+- [ ] Somehow Paramater fixing needs to be different than parameter linking. It's now impossible to simultaneously impose tortuosity and fix the parallel diffusivity of a Stick/Zeppelin model (as in NODDI) without having to hack it in an ugly way.
+- [ ] Separate different optimization code in different files for a modular setup.
 
-Feature Level Issues:
+Feature Issues:
 - [ ] implement standard functions like .predict(mipy_gtab) and .fod(dipy_sphere), as well as Akaike Information Criterion (AIC) and Bayesian information criterion (BIC). 
 - [ ] Implement sparse dictionary fitting using http://spams-devel.gforge.inria.fr/ as in AMICO.
 - [ ] optional package
 - [ ] Peaks from fitted model parameters.
-- [ ] deep q-space learning Golkov et al.
+- [ ] deep q-space learning Golkov et al. https://sci-hub.io/10.1109/TMI.2016.2551324
 - [ ] Is the MIX estimation of linear parameters influenced by tortuosity?
 - [ ] add brute force optimization to find good starting parameters for gradient-based optimization.
-- [ ] Somehow Paramater fixing needs to be different than parameter linking. It's now impossible to simultaneously impose tortuosity and fix the parallel diffusivity of a Stick/Zeppelin model (as in NODDI) without having to hack it in an ugly way.
 
 Publication Issues:
 - [ ] How to get mipy into nipy?
