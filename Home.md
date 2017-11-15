@@ -2,7 +2,8 @@ Welcome to the microstruktur wiki!
 
 Framework Issues:
 - [ ] To improve familiarity for dipy users we need something like dipy's MultiVoxelFit that returns a CalleableArray Fit class containing the fitted parameters etc per voxel. But, to save time, how can we automatically bake the *multi_processing* module into the voxel-wise fitting?
-- [ ] Somehow Paramater fixing needs to be different than parameter linking. It's now impossible to simultaneously impose tortuosity and fix the parallel diffusivity of a Stick/Zeppelin model (as in NODDI) without having to hack it in an ugly way.
+- [ ] Create parameter_to_parameter_vector that takes missing inputs and uses None's for the missing ones. Same for bool function to impose fixed parameters.
+- [ ] If gradient_descent fitting is used, use brute_force to find None parameters.
 - [ ] Separate different optimization code in different files for a modular setup.
 
 Feature Issues:
