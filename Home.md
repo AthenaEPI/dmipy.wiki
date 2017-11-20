@@ -7,6 +7,7 @@ Framework Issues:
 - [ ] possibility to include dask https://github.com/dask/dask-glm/pull/50.
 
 Feature Issues:
+- [ ] visualize model using graph nodes from optimized parameters -> linked / preset parameters -> input for models -> combined signal. dask uses http://www.graphviz.org/.
 - [ ] implement standard functions like .predict(mipy_gtab) and .fod(dipy_sphere), as well as Akaike Information Criterion (AIC) and Bayesian information criterion (BIC). 
 - [ ] Implement sparse dictionary fitting using http://spams-devel.gforge.inria.fr/ as in AMICO.
 - [ ] Peaks from fitted model parameters.
