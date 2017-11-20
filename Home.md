@@ -6,6 +6,7 @@ Framework Issues:
 - [ ] Separate different optimization code in different files for a modular setup.
 - [ ] possibility to include dask https://github.com/dask/dask-glm/pull/50, http://dask-glm.readthedocs.io/en/latest/api.html#module-dask_glm.estimators.
 - [ ] use numba as optional package and compile base math functions (spherical harmonics, dot products).
+- [ ] futures.
 
 Feature Issues:
 - [ ] visualize model using graph nodes from optimized parameters -> linked / preset parameters -> input for models -> combined signal. dask uses http://www.graphviz.org/.
