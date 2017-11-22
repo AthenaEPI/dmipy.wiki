@@ -13,6 +13,7 @@ Feature Issues:
 - [ ] Peaks from fitted model parameters.
 - [ ] deep q-space learning Golkov et al. https://sci-hub.io/10.1109/TMI.2016.2551324
 - [ ] Is the MIX estimation of linear parameters influenced by tortuosity?
+- [ ] Add some saved acquisition schemes that can be easily called (hcp wu min & mgh)
 
 Publication Issues:
 - [ ] How to get mipy into nipy?
