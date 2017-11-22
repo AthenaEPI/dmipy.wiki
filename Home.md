@@ -29,6 +29,7 @@ Low priority issues:
 - [ ] Function that outputs the latex equation of the combined microstructure model. Could be useful to check if the links have been made correctly..
 - [ ] Python 3 compatibility
 - [ ] speed up estimation of spherical harmonics bingham / watson. Sphere function can be precomputed and spherical harmonics order can be dependent on concentration.
+- [ ] directly estimate bingham / watson in spherical harmonics https://arxiv.org/pdf/1501.04395.pdf
 
 Issues for later:
 - [ ] Analytic gradients in optimization. Can the objective function also pass the Jacobian if analytic gradients are available?
