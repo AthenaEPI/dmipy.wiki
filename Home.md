@@ -3,7 +3,6 @@ Welcome to the microstruktur wiki!
 Framework Issues:
 - [ ] To improve familiarity for dipy users we need something like dipy's MultiVoxelFit that returns a CalleableArray Fit class containing the fitted parameters etc per voxel.
 - [ ] Separate different optimization code in different files for a modular setup.
-- [ ] possibility to include dask https://github.com/dask/dask-glm/pull/50, http://dask-glm.readthedocs.io/en/latest/api.html#module-dask_glm.estimators.
 - [ ] use numba as optional package and compile base math functions (spherical harmonics, dot products).
 - [ ] futures.
 
@@ -13,7 +12,6 @@ Feature Issues:
 - [ ] Peaks from fitted model parameters.
 - [ ] deep q-space learning Golkov et al. https://sci-hub.io/10.1109/TMI.2016.2551324
 - [ ] Is the MIX estimation of linear parameters influenced by tortuosity?
-- [ ] Add some saved acquisition schemes that can be easily called (hcp wu min & mgh)
 
 Publication Issues:
 - [ ] How to get mipy into nipy?
@@ -21,10 +19,8 @@ Publication Issues:
 Low priority issues:
 - [ ] Test: What is the restricted boundary case for VanGelderen cylinder (gaussian phase)?
 - [ ] I5MultipleCorrelationFunctionApproximation as fifth cylinder model.
-- [ ] nice 1 slice of multishell dataset to illustrate 
 - [ ] Put Demian's Sphere (the van gelderen approximzation) code into toolbox as S1 or something...
 - [ ] Complete examples of previously proposed models.
-- [ ] Function that outputs the latex equation of the combined microstructure model. Could be useful to check if the links have been made correctly..
 - [ ] Python 3 compatibility
 - [ ] speed up estimation of spherical harmonics bingham / watson. Sphere function can be precomputed and spherical harmonics order can be dependent on concentration.
 - [ ] directly estimate bingham / watson in spherical harmonics https://arxiv.org/pdf/1501.04395.pdf
