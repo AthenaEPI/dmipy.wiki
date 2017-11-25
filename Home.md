@@ -22,7 +22,7 @@ Low priority issues:
 - [ ] Put Demian's Sphere (the van gelderen approximzation) code into toolbox as S1 or something...
 - [ ] Complete examples of previously proposed models.
 - [ ] Python 3 compatibility
-- [ ] speed up estimation of spherical harmonics bingham / watson. Sphere function can be precomputed and spherical harmonics order can be dependent on concentration.
+- [ ] Only still speed up estimation of spherical harmonics bingham.
 - [ ] directly estimate bingham / watson in spherical harmonics https://arxiv.org/pdf/1501.04395.pdf
 
 Issues for later:
