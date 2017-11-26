@@ -3,7 +3,6 @@ Welcome to the microstruktur wiki!
 Framework Issues:
 - [ ] To improve familiarity for dipy users we need something like dipy's MultiVoxelFit that returns a CalleableArray Fit class containing the fitted parameters etc per voxel.
 - [ ] Separate different optimization code in different files for a modular setup.
-- [ ] use numba as optional package and compile base math functions (spherical harmonics, dot products).
 - [ ] futures.
 
 Feature Issues:
@@ -12,6 +11,10 @@ Feature Issues:
 - [ ] Peaks from fitted model parameters.
 - [ ] deep q-space learning Golkov et al. https://sci-hub.io/10.1109/TMI.2016.2551324
 - [ ] Is the MIX estimation of linear parameters influenced by tortuosity?
+- [ ] estimate only l0 coefficients for rotational harmonics...
+
+Bugs:
+- [ ] keyerror in initial condition.
 
 Publication Issues:
 - [ ] How to get mipy into nipy?
