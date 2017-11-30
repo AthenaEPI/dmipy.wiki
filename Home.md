@@ -3,7 +3,6 @@ Welcome to the microstruktur wiki!
 Framework Issues:
 - [ ] To improve familiarity for dipy users we need something like dipy's MultiVoxelFit that returns a CalleableArray Fit class containing the fitted parameters etc per voxel.
 - [ ] Separate different optimization code in different files for a modular setup.
-- [ ] futures.
 
 Feature Issues:
 - [ ] visualize model using graph nodes from optimized parameters -> linked / preset parameters -> input for models -> combined signal. dask uses http://www.graphviz.org/.
