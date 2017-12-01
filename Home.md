@@ -13,6 +13,7 @@ Feature Issues:
 
 Bugs:
 - [ ] keyerror in initial condition.
+- [ ] Only use nested volume fractions internally. Input/Output fractions should be absolute as in they should add up to one together.
 
 Publication Issues:
 - [ ] How to get mipy into nipy?
