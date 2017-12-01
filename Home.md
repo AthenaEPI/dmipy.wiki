@@ -6,7 +6,7 @@ Issues
 - [ ] Implement sparse dictionary fitting using http://spams-devel.gforge.inria.fr/ as in AMICO.
 - [ ] deep q-space learning Golkov et al. https://sci-hub.io/10.1109/TMI.2016.2551324
 - [ ] Is the MIX estimation of linear parameters influenced by tortuosity?
-- [ ] Print acknowledgements to Camino and and HCP when loading the data.
+- [ ] TE in acquisition schemes.
 
 Bugs:
 - [ ] keyerror in initial condition.
