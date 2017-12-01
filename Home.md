@@ -10,6 +10,7 @@ Issues
 
 Bugs:
 - [ ] keyerror in initial condition.
+- [ ] Nested tortuosity works for regular noddi, but how does that work for NODDIx?
 - [ ] Only use nested volume fractions internally. Input/Output fractions should be absolute as in they should add up to one together.
 
 Publication Issues:
