@@ -7,11 +7,11 @@ Issues
 - [ ] deep q-space learning Golkov et al. https://sci-hub.io/10.1109/TMI.2016.2551324
 - [ ] Is the MIX estimation of linear parameters influenced by tortuosity?
 - [ ] TE in acquisition schemes.
+- 
 
 Bugs:
 - [ ] keyerror in initial condition.
-- [ ] Nested tortuosity works for regular noddi, but how does that work for NODDIx?
-- [ ] Only use nested volume fractions internally. Input/Output fractions should be absolute as in they should add up to one together.
+- [ ] Only use nested volume fractions internally. Input/Output fractions should be absolute as in they should add up to one together - which also fixes NODDIx tortuosity fractions.
 
 Publication Issues:
 - [ ] How to get mipy into nipy?
@@ -20,9 +20,8 @@ Low priority issues:
 - [ ] Test: What is the restricted boundary case for VanGelderen cylinder (gaussian phase)?
 - [ ] I5MultipleCorrelationFunctionApproximation as fifth cylinder model.
 - [ ] Put Demian's Sphere (the van gelderen approximzation) code into toolbox as S1 or something...
-- [ ] Complete examples of previously proposed models.
 - [ ] Python 3 compatibility
-- [ ] Only still speed up estimation of spherical harmonics bingham.
+- [ ] make bingham and watson both sh-order and sphere dependent (so less points are sampled at lower sh-orders)
 
 Issues for later:
 - [ ] Analytic gradients in optimization.
