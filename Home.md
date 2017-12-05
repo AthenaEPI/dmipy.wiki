@@ -7,7 +7,7 @@ Issues
 - [ ] deep q-space learning Golkov et al. https://sci-hub.io/10.1109/TMI.2016.2551324
 - [ ] Is the MIX estimation of linear parameters influenced by tortuosity?
 - [ ] TE in acquisition schemes.
-- 
+- [ ] psi from dti fit.
 
 Bugs:
 - [ ] keyerror in initial condition.
