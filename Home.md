@@ -8,6 +8,7 @@ Issues
 - [ ] Is the MIX estimation of linear parameters influenced by tortuosity?
 - [ ] TE in acquisition schemes.
 - [ ] psi from dti fit.
+- [ ] Watson/Bingham distribution should actually be used as a distributer instead of hardcoded all examples of watson/bingham combinations. e.g. watson_distributed_model = watson_distribute(models=[stick, zeppelin]). the distributed model should take on the model parameters of the sub-models and have one volume fraction f_intra, so it can take up to 2 models only. Result will be 1) cleaner usage, 2) faster because the distribution is only calculated once for both models, 3) distributed_models will become obsolete, 4) mix will then work properly since the linear parameters are now separated from the nonlinear parameters when there is tortuosity. Think about how to combine gamma_distribution and spherical distributions.  
 
 Bugs:
 - [ ] keyerror in initial condition.
