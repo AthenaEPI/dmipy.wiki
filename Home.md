@@ -5,13 +5,12 @@ Issues
 - [ ] visualize model using graph nodes from optimized parameters -> linked / preset parameters -> input for models -> combined signal. dask uses http://www.graphviz.org/.
 - [ ] Implement sparse dictionary fitting using http://spams-devel.gforge.inria.fr/ as in AMICO.
 - [ ] deep q-space learning Golkov et al. https://sci-hub.io/10.1109/TMI.2016.2551324
-- [ ] Is the MIX estimation of linear parameters influenced by tortuosity?
 - [ ] TE in acquisition schemes.
-- [ ] Watson/Bingham distribution should actually be used as a distributer instead of hardcoded all examples of watson/bingham combinations. e.g. watson_distributed_model = watson_distribute(models=[stick, zeppelin]). the distributed model should take on the model parameters of the sub-models and have one volume fraction f_intra, so it can take up to 2 models only. Result will be 1) cleaner usage, 2) faster because the distribution is only calculated once for both models, 3) distributed_models will become obsolete, 4) mix will then work properly since the linear parameters are now separated from the nonlinear parameters when there is tortuosity. Think about how to combine gamma_distribution and spherical distributions.  
-- [ ] beta as fraction of kappa
+- [ ] still implement Gamma in distributed model.
 
 Bugs:
 - [ ] keyerror in initial condition.
+- [ ] catch for if optimization flag is off but no initial condition is given.
 
 Publication Issues:
 - [ ] How to get mipy into nipy?
