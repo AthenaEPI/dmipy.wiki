@@ -6,8 +6,9 @@ Issues
 - [ ] visualize model using graph nodes from optimized parameters -> linked / preset parameters -> input for models -> combined signal. dask uses http://www.graphviz.org/.
 - [ ] Implement sparse dictionary fitting using http://spams-devel.gforge.inria.fr/ as in AMICO.
 - [ ] deep q-space learning Golkov et al. https://sci-hub.io/10.1109/TMI.2016.2551324
-- [ ] check doe jit class on basic biophysical models and distributions 
-Renamepackage to mipy, rename multicompartment model. Remove microstructure model class inheritance from blocks.
+- [ ] Rename package to mipy
+- [ ] Rename multicompartment model.
+- [ ] Remove microstructure model class inheritance from blocks. should be only on Multicompartment model.
 
 Bugs:
 - [ ] keyerror in initial condition.
