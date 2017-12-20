@@ -11,6 +11,7 @@ Issues
 - [ ] Remove microstructure model class inheritance from blocks. should be only on Multicompartment model.
 - [ ] optimize gamma-distributed cylinder models. They are rediculously slow now.
 - [ ] overload tortuosity function with 2 or 3 inputs.
+- [ ] clean up MicrostructureModel.
 
 Bugs:
 - [ ] keyerror in initial condition.
