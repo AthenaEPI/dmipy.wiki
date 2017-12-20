@@ -9,7 +9,6 @@ Issues
 - [ ] Rename package to mipy
 - [ ] Rename multicompartment model.
 - [ ] Remove microstructure model class inheritance from blocks. should be only on Multicompartment model.
-- [ ] optimize gamma-distributed cylinder models. They are ridiculously slow now.
 - [ ] overload tortuosity function with 2 or 3 inputs.
 - [ ] clean up MicrostructureModel.
 - [ ] profile DistributedModel for inefficiencies (probably some gets can be removed)
