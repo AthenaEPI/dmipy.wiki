@@ -7,6 +7,8 @@ Issues
 - [ ] Implement sparse dictionary fitting using http://spams-devel.gforge.inria.fr/ as in AMICO.
 - [ ] deep q-space learning Golkov et al. https://sci-hub.io/10.1109/TMI.2016.2551324
 - [ ] check doe jit class on basic biophysical models and distributions 
+Renamepackage to mipy, rename multicompartment model. Remove microstructure model class inheritance from blocks.
+
 Bugs:
 - [ ] keyerror in initial condition.
 - [ ] catch for if optimization flag is off but no initial condition is given.
