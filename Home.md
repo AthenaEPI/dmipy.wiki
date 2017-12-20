@@ -9,7 +9,6 @@ Issues
 - [ ] Rename package to mipy
 - [ ] Remove microstructure model class inheritance from blocks. should be only on Multicompartment model.
 - [ ] clean up MicrostructureModel.
-- [ ] profile DistributedModel for inefficiencies (probably some gets can be removed)
 - [ ] Finish examples
 - [ ] parameterwise derivative of cost function for fitted model as parameter uncertainty estimate.
 - [ ] Tests for distributedModel
