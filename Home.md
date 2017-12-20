@@ -16,6 +16,7 @@ Issues
 Bugs:
 - [ ] keyerror in initial condition.
 - [ ] catch for if optimization flag is off but no initial condition is given.
+- [ ] error in axcaliber scheme when bshell distance is very low.
 
 Publication Issues:
 - [ ] How to get mipy into nipy?
