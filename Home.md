@@ -9,6 +9,7 @@ Issues
 - [ ] Rename package to mipy
 - [ ] Rename multicompartment model.
 - [ ] Remove microstructure model class inheritance from blocks. should be only on Multicompartment model.
+- [ ] optimize gamma-distributed cylinder models. They are rediculously slow now.
 
 Bugs:
 - [ ] keyerror in initial condition.
