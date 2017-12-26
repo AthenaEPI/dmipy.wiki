@@ -3,9 +3,6 @@ Welcome to the microstruktur wiki!
 Issues
 - [ ] Separate different optimization code in different files for a modular setup.
 - [ ] Call optimziation algorithms as separate class that can prepare some parameters based on the input (which parameters are linear etc.)
-- [ ] visualize model using graph nodes from optimized parameters -> linked / preset parameters -> input for models -> combined signal. dask uses http://www.graphviz.org/.
-- [ ] Implement sparse dictionary fitting using http://spams-devel.gforge.inria.fr/ as in AMICO.
-- [ ] deep q-space learning Golkov et al. https://sci-hub.io/10.1109/TMI.2016.2551324
 - [ ] Remove microstructure model class inheritance from blocks. should be only on Multicompartment model.
 - [ ] clean up MicrostructureModel.
 - [ ] Finish examples
@@ -21,6 +18,9 @@ Publication Issues:
 - [ ] How to get mipy into nipy?
 
 Low priority issues:
+- [ ] visualize model using graph nodes from optimized parameters -> linked / preset parameters -> input for models -> combined signal. dask uses http://www.graphviz.org/.
+- [ ] Implement sparse dictionary fitting using http://spams-devel.gforge.inria.fr/ as in AMICO.
+- [ ] deep q-space learning Golkov et al. https://sci-hub.io/10.1109/TMI.2016.2551324
 - [ ] Test: What is the restricted boundary case for VanGelderen cylinder (gaussian phase)?
 - [ ] I5MultipleCorrelationFunctionApproximation as fifth cylinder model.
 - [ ] Put Demian's Sphere (the van gelderen approximzation) code into toolbox as S1 or something...
