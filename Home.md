@@ -7,6 +7,9 @@ Issues
 - [ ] clean up MicrostructureModel.
 - [ ] Finish examples
 - [ ] Tests for distributedModel
+- [ ] Tests sphere models
+- [ ] put distributions in separate folder
+- [ ] rename microstruktur folder to mipy... will require renaming all imports.
 
 Bugs:
 - [ ] keyerror in initial condition.
