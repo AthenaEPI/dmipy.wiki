@@ -12,7 +12,7 @@ Bugs:
 - [ ] keyerror in initial condition.
 - [ ] catch for if optimization flag is off but no initial condition is given.
 - [ ] error in axcaliber scheme when bshell distance is very low. This is probably essential to make a "correct" acquisition scheme to do dispersed axcaliber: basically each "shell" should be just be points with exactly the same gradient strength and diffusion times. Shouldn't actually be that bad since the distribution is only computed once in the DistributedModel.
-- [ ] probably but in S4Sphere model
+- [ ] probably bug in S4Sphere model
 
 Publication Issues:
 - [ ] How to get mipy into nipy?
