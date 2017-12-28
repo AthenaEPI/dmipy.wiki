@@ -2,7 +2,7 @@ Welcome to the microstruktur wiki!
 
 Issues
 - [ ] Separate different optimization code in different files for a modular setup.
-- [ ] Call optimziation algorithms as separate class that can prepare some parameters based on the input (which parameters are linear etc.)
+- [ ] find optimal parameters for Ns and NSpherePoints for arbitrary model setup.
 - [ ] Remove microstructure model class inheritance from blocks. should be only on Multicompartment model.
 - [ ] clean up MicrostructureModel.
 - [ ] Finish examples
