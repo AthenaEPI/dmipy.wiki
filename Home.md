@@ -10,6 +10,7 @@ Issues
 - [ ] Tests sphere models
 - [ ] put distributions in separate folder
 - [ ] rename microstruktur folder to mipy... will require renaming all imports.
+- [ ] self.parameter_scales and self.parameter_ranges are very inefficient functions...
 
 Bugs:
 - [ ] keyerror in initial condition.
