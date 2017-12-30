@@ -11,6 +11,8 @@ Issues
 - [ ] put distributions in separate folder
 - [ ] rename microstruktur folder to mipy... will require renaming all imports.
 - [ ] self.parameter_scales and self.parameter_ranges are very inefficient functions...
+- [ ] put fetch_verdict function to load verdict data and scheme
+- [ ] add acquisition_scheme_from_camino_scheme function.
 
 Bugs:
 - [ ] keyerror in initial condition.
