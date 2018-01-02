@@ -2,13 +2,13 @@ Welcome to the microstruktur wiki!
 
 Issues
 - [ ] find optimal parameters for Ns and NSpherePoints for arbitrary model setup.
-- [ ] Remove microstructure model class inheritance from blocks. should be only on Multicompartment model.
-- [ ] clean up MicrostructureModel.
+- [ ] BiophysicalModels, DistributedModels and MultiCompartment models should all inherit the same CompartmentModel class that allows for fitting and simulating of data. The DistributedModel and MultiCompartment model classes should only just aggregate the parameters/scales/ranges etc.
+- [ ] CompartmentModel should have fix_parameter function that sets self.parameter of the model to that value and removes it from the self.parameter_ranges/scales/cardinality. should function as model.fix_parameter("parameter", value).
+- [ ] MicrostructureModel should be CompartmentModel and clean up.
 - [ ] Finish examples
 - [ ] Tests for distributedModel / Watson / Bingham / Gamma
 - [ ] Tests sphere models
 - [ ] Test optimizers
-- [ ] put distributions in separate folder
 - [ ] rename microstruktur folder to mipy... will require renaming all imports.
 - [ ] self.parameter_scales and self.parameter_ranges are very inefficient functions...
 - [ ] put fetch_verdict function to load verdict data and scheme
