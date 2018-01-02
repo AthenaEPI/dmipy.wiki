@@ -19,7 +19,7 @@ Issues for first release:
 
 Bugs:
 - [ ] keyerror in initial condition.
-- [ ] catch for if optimization flag is off but no initial condition is given.
+- [ ] catch for if optimization flag is off but no initial condition is given. This will be fixed by fix_parameter function.
 
 Issues for later:
 - [ ] I5MultipleCorrelationFunctionApproximation as fifth cylinder/sphere model.
