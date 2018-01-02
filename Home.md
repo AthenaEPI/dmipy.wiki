@@ -20,7 +20,6 @@ Issues for first release:
 Bugs:
 - [ ] keyerror in initial condition.
 - [ ] catch for if optimization flag is off but no initial condition is given.
-- [ ] probably bug in S4Sphere model
 
 Issues for later:
 - [ ] I5MultipleCorrelationFunctionApproximation as fifth cylinder/sphere model.
