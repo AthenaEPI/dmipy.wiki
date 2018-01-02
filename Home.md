@@ -13,7 +13,7 @@ Issues
 - [ ] self.parameter_scales and self.parameter_ranges are very inefficient functions...
 - [ ] put fetch_verdict function to load verdict data and scheme
 - [ ] add acquisition_scheme_from_camino_scheme function.
-- [ ] think on best way to pass acquisition scheme to models.
+- [ ] Just put acquisition scheme and data together as input for fit - instead of now that i give it during MC model creation.
 
 Bugs:
 - [ ] keyerror in initial condition.
