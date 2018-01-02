@@ -13,6 +13,7 @@ Issues
 - [ ] self.parameter_scales and self.parameter_ranges are very inefficient functions...
 - [ ] put fetch_verdict function to load verdict data and scheme
 - [ ] add acquisition_scheme_from_camino_scheme function.
+- [ ] think on best way to pass acquisition scheme to models.
 
 Bugs:
 - [ ] keyerror in initial condition.
@@ -32,7 +33,7 @@ Low priority issues:
 - [ ] make bingham and watson both sh-order and sphere dependent (so less points are sampled at lower sh-orders)
 
 Issues for later:
-- [ ] MultiObjectiveMultiCompartmentModel that takes different models that fit different data sets but have linked parameters.
+- [ ] MultiObjectiveMultiCompartmentModel that takes different models that fit different data sets but have linked parameters. Function call should be momc = MultiObjectiveMultiCompartmentModel(models=[model1, model2], parameter_links=[parameter_links]), and then momc.fit(data=[data1, data2], options).
 - [ ] Analytic gradients in optimization.
 - [ ] Bingham is currently normalized using spherical mean instead of analytically. The implementation of the generalized hyperconfluent function of Matrix argument is required, see http://www-math.mit.edu/~plamen/files/hyper.pdf. This is also of consequence for closed form watson/bingham dispersed stick implementations, see Appendix A in https://sci-hub.io/10.1016/j.neuroimage.2012.01.056.
 - [ ] directly estimate bingham / watson in spherical harmonics https://arxiv.org/pdf/1501.04395.pdf
