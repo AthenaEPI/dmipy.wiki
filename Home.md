@@ -4,6 +4,7 @@ Issues for first release:
 - [ ] find optimal parameters for Ns and NSpherePoints for arbitrary model setup.
 - [ ] BiophysicalModels, DistributedModels and MultiCompartment models should all inherit the same CompartmentModel class that allows for fitting and simulating of data. The DistributedModel and MultiCompartment model classes should only just aggregate the parameters/scales/ranges etc.
 - [ ] CompartmentModel should have fix_parameter function that sets self.parameter of the model to that value and removes it from the self.parameter_ranges/scales/cardinality. should function as model.fix_parameter("parameter", value).
+- [ ] separate brute2fine into brute and fine. brute estimates the x0 closest to the grid, fine estimate the fine result.
 - [ ] peaks 
 - [ ] MicrostructureModel should be ModelingFramework, all models enherit ModelingFramework.
 - [ ] Finish examples
@@ -14,7 +15,6 @@ Issues for first release:
 - [ ] self.parameter_scales and self.parameter_ranges are very inefficient functions...
 - [ ] put fetch_verdict function to load verdict data and scheme
 - [ ] add acquisition_scheme_from_camino_scheme function.
-- [ ] Just put acquisition scheme and data together as input for fit - instead of now that i give it during MC model creation.
 - [ ] Python 3 compatibility
 - [ ] Test: What is the restricted boundary case for VanGelderen cylinder (gaussian phase)?
 
