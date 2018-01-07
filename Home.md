@@ -2,18 +2,17 @@ Welcome to the microstruktur wiki!
 
 Issues for first release:
 - [ ] find optimal parameters for Ns and NSpherePoints for arbitrary model setup.
-- [ ] BiophysicalModels, DistributedModels and MultiCompartment models should all inherit the same CompartmentModel class that allows for fitting and simulating of data. The DistributedModel and MultiCompartment model classes should only just aggregate the parameters/scales/ranges etc.
+- [ ] Cleanup class inheritance of the modeling framework. The DistributedModel and MultiCompartment model classes should only just aggregate the parameters/scales/ranges etc.
 - [ ] peaks 
-- [ ] MicrostructureModel should be ModelingFramework, all models enherit ModelingFramework.
+- [ ] set_parameter_tortuosity and set_parameter_equality and set_parameter_fixed should be part of distributed and multicompartment framework - instead of set_parameter_links. Also set_custom_parameter_link(function).
 - [ ] Finish examples
 - [ ] Tests for distributedModel / Watson / Bingham / Gamma
-- [ ] Tests sphere models
 - [ ] Test optimizers
 - [ ] self.parameter_scales and self.parameter_ranges are very inefficient functions...
 - [ ] put fetch_verdict function to load verdict data and scheme
 - [ ] add acquisition_scheme_from_camino_scheme function.
 - [ ] Python 3 compatibility
-- [ ] Test: What is the restricted boundary case for VanGelderen cylinder (gaussian phase)?
+- [ ] Tests for Gaussian Phase (Demian)
 
 Bugs:
 - [ ] keyerror in initial condition.
