@@ -30,3 +30,7 @@ Issues for later:
 - [ ] directly estimate bingham / watson in spherical harmonics https://arxiv.org/pdf/1501.04395.pdf
 - [ ] Implement Matrix-Variate Distribution models and DIAMOND (Scherrer).
 - [ ] Implement Spherical harmonics as a non-parametric density for micro-environments. Can be done using MIX after I implement the distribution class.
+### Examples not to be included in first version
+- AxCaliber in presence of axon dispersion [unpublished but similar to Zhang at al. 2010]
+- AxCaliber with restricted extra-axonal diffusion [Burcaw et al. 2015]
+- MC-SMT with restricted extra-axonal diffusion [unpublished]
