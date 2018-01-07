@@ -9,7 +9,6 @@ Issues for first release:
 - [ ] Tests for distributedModel / Watson / Bingham / Gamma
 - [ ] Tests sphere models
 - [ ] Test optimizers
-- [ ] rename microstruktur folder to mipy... will require renaming all imports.
 - [ ] self.parameter_scales and self.parameter_ranges are very inefficient functions...
 - [ ] put fetch_verdict function to load verdict data and scheme
 - [ ] add acquisition_scheme_from_camino_scheme function.
