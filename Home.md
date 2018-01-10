@@ -11,6 +11,7 @@ Issues for first release:
 - [ ] put fetch_verdict function to load verdict data and scheme
 - [ ] add acquisition_scheme_from_camino_scheme function.
 - [ ] Python 3 compatibility
+- [ ] replace cvxpy with scipy minimize(method=’SLSQP’).
 - [ ] mix should not guess for volume fractions since they are ignored. just add dummy ones with len(self.model.models) in the first line of stochastic_cost_function.
 - [ ] pinv to inv in stochastic cost function.
 - [ ] Tests for Gaussian Phase (Demian)
