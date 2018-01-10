@@ -11,6 +11,7 @@ Issues for first release:
 - [ ] put fetch_verdict function to load verdict data and scheme
 - [ ] add acquisition_scheme_from_camino_scheme function.
 - [ ] Python 3 compatibility
+- [ ] l0.5-norm for mix as in (Zhu, Xinghua, et al. "Model selection and estimation of multi-compartment models in diffusion MRI with a Rician noise model." IPMI. 2013.)
 - [ ] Tests for Gaussian Phase (Demian)
 
 Bugs:
