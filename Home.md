@@ -1,7 +1,6 @@
 Welcome to the microstruktur wiki!
 
 Issues for first release:
-- [ ] find optimal parameters for Ns and NSpherePoints for arbitrary model setup.
 - [ ] Cleanup class inheritance of the modeling framework. The DistributedModel and MultiCompartment model classes should only just aggregate the parameters/scales/ranges etc.
 - [ ] peaks with corresponding peak intensities.
 - [ ] set_parameter_tortuosity and set_parameter_equality and set_parameter_fixed should be part of distributed and multicompartment framework - instead of set_parameter_links. Also set_custom_parameter_link(function).
@@ -19,6 +18,7 @@ Bugs:
 - [ ] catch for if optimization flag is off but no initial condition is given.
 
 Issues for later:
+- [ ] find optimal parameters for Ns and NSpherePoints for arbitrary model setup.
 - [ ] I5MultipleCorrelationFunctionApproximation as fifth cylinder/sphere model.
 - [ ] make bingham and watson both sh-order and sphere dependent (so less points are sampled at lower sh-orders)
 - [ ] visualize model using graph nodes from optimized parameters -> linked / preset parameters -> input for models -> combined signal. dask uses http://www.graphviz.org/.
