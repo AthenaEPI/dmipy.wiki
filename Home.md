@@ -11,8 +11,7 @@ Issues for first release:
 - [ ] put fetch_verdict function to load verdict data and scheme
 - [ ] add acquisition_scheme_from_camino_scheme function.
 - [ ] Python 3 compatibility
-- [ ] l0.5-norm for mix as in (Zhu, Xinghua, et al. "Model selection and estimation of multi-compartment models in diffusion MRI with a Rician noise model." IPMI. 2013.)
-- [ ] mix should not guess for volume fractions since they are ignored. just add dummy ones in the first line of stochastic_cost_function.
+- [ ] mix should not guess for volume fractions since they are ignored. just add dummy ones with len(self.model.models) in the first line of stochastic_cost_function.
 - [ ] pinv to inv in stochastic cost function.
 - [ ] Tests for Gaussian Phase (Demian)
 
@@ -21,6 +20,7 @@ Bugs:
 - [ ] catch for if optimization flag is off but no initial condition is given.
 
 Issues for later:
+- [ ] l0.5-norm for mix as in (Zhu, Xinghua, et al. "Model selection and estimation of multi-compartment models in diffusion MRI with a Rician noise model." IPMI. 2013.).
 - [ ] find optimal parameters for Ns and NSpherePoints for arbitrary model setup.
 - [ ] I5MultipleCorrelationFunctionApproximation as fifth cylinder/sphere model.
 - [ ] make bingham and watson both sh-order and sphere dependent (so less points are sampled at lower sh-orders)
