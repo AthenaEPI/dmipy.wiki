@@ -12,6 +12,7 @@ Issues for first release:
 - [ ] add acquisition_scheme_from_camino_scheme function.
 - [ ] Python 3 compatibility
 - [ ] l0.5-norm for mix as in (Zhu, Xinghua, et al. "Model selection and estimation of multi-compartment models in diffusion MRI with a Rician noise model." IPMI. 2013.)
+- [ ] mix should not guess for volume fractions since they are ignored. just add dummy ones in the first line of stochastic_cost_function.
 - [ ] Tests for Gaussian Phase (Demian)
 
 Bugs:
