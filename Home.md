@@ -4,7 +4,6 @@ Issues for first release:
 - [ ] find optimal parameters for Ns and NSpherePoints for arbitrary model setup.
 - [ ] Cleanup class inheritance of the modeling framework. The DistributedModel and MultiCompartment model classes should only just aggregate the parameters/scales/ranges etc.
 - [ ] peaks with corresponding peak intensities.
-- [ ] FOD with optional odi underbound because these things get extremely anisotropic.
 - [ ] set_parameter_tortuosity and set_parameter_equality and set_parameter_fixed should be part of distributed and multicompartment framework - instead of set_parameter_links. Also set_custom_parameter_link(function).
 - [ ] Finish examples
 - [ ] Tests for distributedModel / Watson / Bingham / Gamma
