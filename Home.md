@@ -7,6 +7,7 @@ Issues for first release:
 - [ ] Finish examples
 - [ ] Tests for distributedModel / Watson / Bingham / Gamma
 - [ ] Test optimizers
+- [ ] copy function for bundle class.
 - [ ] self.parameter_scales and self.parameter_ranges are very inefficient functions...
 - [ ] put fetch_verdict function to load verdict data and scheme
 - [ ] Python 3 compatibility
