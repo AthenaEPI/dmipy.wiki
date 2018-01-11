@@ -9,7 +9,6 @@ Issues for first release:
 - [ ] Test optimizers
 - [ ] self.parameter_scales and self.parameter_ranges are very inefficient functions...
 - [ ] put fetch_verdict function to load verdict data and scheme
-- [ ] add acquisition_scheme_from_camino_scheme function.
 - [ ] Python 3 compatibility
 - [ ] replace cvxpy with scipy minimize(method=’SLSQP’).
 - [ ] Tests for Gaussian Phase (Demian)
