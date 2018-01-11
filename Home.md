@@ -13,8 +13,6 @@ Issues for first release:
 - [ ] Python 3 compatibility
 - [ ] replace cvxpy with scipy minimize(method=’SLSQP’).
 - [ ] mix should not guess for volume fractions since they are ignored. just add dummy ones with len(self.model.models) in the first line of stochastic_cost_function.
-- [ ] pinv to inv in stochastic cost function.
-- [ ] replace mean squared error from np.sum(error ** 2 ) to np.dot(error, error)
 - [ ] Tests for Gaussian Phase (Demian)
 
 Bugs:
