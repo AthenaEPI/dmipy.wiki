@@ -12,7 +12,6 @@ Issues for first release:
 - [ ] add acquisition_scheme_from_camino_scheme function.
 - [ ] Python 3 compatibility
 - [ ] replace cvxpy with scipy minimize(method=’SLSQP’).
-- [ ] mix should not guess for volume fractions since they are ignored. just add dummy ones with len(self.model.models) in the first line of stochastic_cost_function.
 - [ ] Tests for Gaussian Phase (Demian)
 
 Bugs:
