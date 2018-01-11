@@ -2,8 +2,6 @@ Welcome to the microstruktur wiki!
 
 Usability Issues for first release:
 - [ ] peaks with corresponding peak intensities.
-- [ ] set_parameter_tortuosity and set_parameter_equality and set_parameter_fixed should be part of distributed and multicompartment framework - instead of set_parameter_links. Also set_custom_parameter_link(function).
-- [ ] copy function for bundle class.
 - [ ] put fetch_verdict function to load verdict data and scheme
 - [ ] Finish examples
 
