@@ -5,16 +5,14 @@ Usability Issues for first release:
 - [ ] set_parameter_tortuosity and set_parameter_equality and set_parameter_fixed should be part of distributed and multicompartment framework - instead of set_parameter_links. Also set_custom_parameter_link(function).
 - [ ] copy function for bundle class.
 - [ ] put fetch_verdict function to load verdict data and scheme
+- [ ] Finish examples
 
 Internal Issues for first release:
 - [ ] Python 3 compatibility
 - [ ] Cleanup class inheritance of the modeling framework. The DistributedModel and MultiCompartment model classes should only just aggregate the parameters/scales/ranges etc.
-
 - [ ] Tests for distributedModel / Watson / Bingham / Gamma
 - [ ] Test optimizers
 - [ ] self.parameter_scales and self.parameter_ranges are very inefficient functions...
-
-
 - [ ] replace cvxpy with scipy minimize(method=’SLSQP’).
 - [ ] Tests for Gaussian Phase (Demian)
 
