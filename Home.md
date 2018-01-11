@@ -1,16 +1,20 @@
 Welcome to the microstruktur wiki!
 
-Issues for first release:
-- [ ] Cleanup class inheritance of the modeling framework. The DistributedModel and MultiCompartment model classes should only just aggregate the parameters/scales/ranges etc.
+Usability Issues for first release:
 - [ ] peaks with corresponding peak intensities.
 - [ ] set_parameter_tortuosity and set_parameter_equality and set_parameter_fixed should be part of distributed and multicompartment framework - instead of set_parameter_links. Also set_custom_parameter_link(function).
-- [ ] Finish examples
+- [ ] copy function for bundle class.
+- [ ] put fetch_verdict function to load verdict data and scheme
+
+Internal Issues for first release:
+- [ ] Python 3 compatibility
+- [ ] Cleanup class inheritance of the modeling framework. The DistributedModel and MultiCompartment model classes should only just aggregate the parameters/scales/ranges etc.
+
 - [ ] Tests for distributedModel / Watson / Bingham / Gamma
 - [ ] Test optimizers
-- [ ] copy function for bundle class.
 - [ ] self.parameter_scales and self.parameter_ranges are very inefficient functions...
-- [ ] put fetch_verdict function to load verdict data and scheme
-- [ ] Python 3 compatibility
+
+
 - [ ] replace cvxpy with scipy minimize(method=’SLSQP’).
 - [ ] Tests for Gaussian Phase (Demian)
 
