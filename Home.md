@@ -7,10 +7,8 @@ Usability Issues for first release:
 
 Internal Issues for first release:
 - [ ] Python 3 compatibility
-- [ ] Cleanup class inheritance of the modeling framework. The DistributedModel and MultiCompartment model classes should only just aggregate the parameters/scales/ranges etc.
 - [ ] Tests for distributedModel / Watson / Bingham / Gamma
 - [ ] Test optimizers
-- [ ] self.parameter_scales and self.parameter_ranges are very inefficient functions...
 - [ ] put underscores before numba optimized function wrappers.
 - [ ] Tests for Gaussian Phase (Demian)
 
