@@ -11,7 +11,6 @@ Internal Issues for first release:
 - [ ] Tests for distributedModel / Watson / Bingham / Gamma
 - [ ] Test optimizers
 - [ ] self.parameter_scales and self.parameter_ranges are very inefficient functions...
-- [ ] replace cvxpy with scipy minimize(method=’SLSQP’).
 - [ ] put underscores before numba optimized function wrappers.
 - [ ] Tests for Gaussian Phase (Demian)
 
