@@ -2,8 +2,9 @@ Welcome to the microstruktur wiki!
 
 Usability Issues for first release:
 - [ ] peaks with corresponding peak intensities.
-- [ ] put fetch_verdict function to load verdict data and scheme
 - [ ] Finish examples
+- [ ] add docs for functions
+- [ ] how to properly add citations to notebooks
 
 Internal Issues for first release:
 - [ ] Python 3 compatibility
@@ -17,6 +18,7 @@ Bugs:
 - [ ] catch for if optimization flag is off but no initial condition is given.
 
 Issues for later:
+- [ ] put fetch_verdict function to load verdict data and scheme
 - [ ] l0.5-norm for mix as in (Zhu, Xinghua, et al. "Model selection and estimation of multi-compartment models in diffusion MRI with a Rician noise model." IPMI. 2013.).
 - [ ] find optimal parameters for Ns and NSpherePoints for arbitrary model setup.
 - [ ] I5MultipleCorrelationFunctionApproximation as fifth cylinder/sphere model.
