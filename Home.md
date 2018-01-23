@@ -18,6 +18,7 @@ Bugs:
 - [ ] catch for if optimization flag is off but no initial condition is given.
 - [ ] check if multiple TE that b0s correspond to each TE
 - [ ] input for bvector etc must all be floats.
+- [ ] fixed parameters etc aren't restarted after reinitializing the model (distributed)
 
 Issues for later:
 - [ ] put fetch_verdict function to load verdict data and scheme
