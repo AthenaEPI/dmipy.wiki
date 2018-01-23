@@ -12,6 +12,7 @@ Internal Issues for first release:
 - [ ] Test optimizers
 - [ ] put underscores before numba optimized function wrappers.
 - [ ] Tests for Gaussian Phase (Demian)
+- [ ] axcaliber example plot is over radius not over diameters.
 
 Bugs:
 - [ ] keyerror in initial condition.
