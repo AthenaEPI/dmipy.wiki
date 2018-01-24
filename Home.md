@@ -16,7 +16,6 @@ Internal Issues for first release:
 
 Bugs:
 - [ ] catch for if optimization flag is off but no initial condition is given.
-- [ ] check if multiple TE that b0s correspond to each TE
 
 Issues for later:
 - [ ] put fetch_verdict function to load verdict data and scheme
