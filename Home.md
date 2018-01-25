@@ -4,7 +4,6 @@ Usability Issues for first release:
 - [ ] peaks with corresponding peak intensities.
 - [ ] Finish examples
 - [ ] add docs for functions
-- [ ] how to properly add citations to notebooks
 
 Internal Issues for first release:
 - [ ] Python 3 compatibility
