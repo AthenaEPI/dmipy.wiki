@@ -13,6 +13,7 @@ Internal Issues for first release:
 - [ ] Tests for Gaussian Phase (Demian)
 - [ ] axcaliber example plot is over radius not over diameters.
 - [ ] standard for Gamma normalization should be None, otherwise when you visualize it it does not should the distribution of cylinders, but the distribution of spins inside cylinders of that radius.
+- [ ] change input of optimizers to optimizer(model, scheme) so it can be tested outside the fitting process.
 
 Bugs:
 - [ ] catch for if optimization flag is off but no initial condition is given.
