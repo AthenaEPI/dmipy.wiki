@@ -10,12 +10,13 @@ Internal Issues for first release:
 - [ ] Tests for distributedModel / Watson / Bingham / Gamma
 - [ ] Test optimizers
 - [ ] put underscores before numba optimized function wrappers.
-- [ ] function "print_relevant_references" that can model-dependently print the references that are related with the current model composition.
+- [ ] when loading tanguy data change b-value threshold to standard because it doesn't matter for the cylinder model.
 
 Bugs:
 - [ ] catch for if optimization flag is off but no initial condition is given.
 
 Issues for later:
+- [ ] function "print_relevant_references" that can model-dependently print the references that are related with the current model composition.
 - [ ] put fetch_verdict function to load verdict data and scheme
 - [ ] l0.5-norm for mix as in (Zhu, Xinghua, et al. "Model selection and estimation of multi-compartment models in diffusion MRI with a Rician noise model." IPMI. 2013.).
 - [ ] find optimal parameters for Ns and NSpherePoints for arbitrary model setup.
