@@ -3,13 +3,11 @@ Welcome to the microstruktur wiki!
 Usability Issues for first release:
 - [ ] peaks with corresponding peak intensities.
 - [ ] Finish examples
-- [ ] add docs for functions
 
 Internal Issues for first release:
 - [ ] Python 3 compatibility
 - [ ] Tests for distributedModel / Watson / Bingham / Gamma
 - [ ] Test optimizers
-- [ ] put underscores before numba optimized function wrappers.
 - [ ] when loading tanguy data change b-value threshold to standard because it doesn't matter for the cylinder model.
 
 Bugs:
