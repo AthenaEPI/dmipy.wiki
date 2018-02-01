@@ -12,7 +12,6 @@ Internal Issues for first release:
 - [ ] put underscores before numba optimized function wrappers.
 - [ ] axcaliber example plot is over radius not over diameters.
 - [ ] function "print_relevant_references" that can model-dependently print the references that are related with the current model composition.
-- [ ] link to caruyer
 
 Bugs:
 - [ ] catch for if optimization flag is off but no initial condition is given.
