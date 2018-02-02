@@ -1,14 +1,14 @@
 Welcome to the microstruktur wiki!
 
-Usability Issues for first release:
-- [ ] peaks with corresponding peak intensities.
-- [ ] Finish examples
-
-Internal Issues for first release:
+Improvements to make:
 - [ ] Python 3 compatibility
 - [ ] Tests for distributedModel / Watson / Bingham / Gamma
 - [ ] Test optimizers
 - [ ] when loading tanguy data change b-value threshold to standard because it doesn't matter for the cylinder model.
+- [ ] peaks with corresponding peak intensities.
+- [ ] mu parameter ranges should not be constrained somehow.
+- [ ] check parameter initial guess None versus nan.
+- [ ] Brute2Fine should estimate proper grid for mu instead of theta-phi grid in equal steps.
 
 Bugs:
 - [ ] catch for if optimization flag is off but no initial condition is given.
