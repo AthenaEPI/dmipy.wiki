@@ -1,7 +1,6 @@
 Welcome to the microstruktur wiki!
 
 Improvements to make:
-- [ ] Python 3 compatibility
 - [ ] Tests for distributedModel / Watson / Bingham / Gamma
 - [ ] Test optimizers
 - [ ] when loading tanguy data change b-value threshold to standard because it doesn't matter for the cylinder model.
