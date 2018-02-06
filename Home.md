@@ -6,6 +6,8 @@ Improvements to make:
 - [ ] check parameter initial guess None versus nan.
 - [ ] let dipy-csd be the first spherical mean FOD optimizer in FittedMultiCompartmentSphericalMeanModel.
 - [ ] add warning upon creating compartment model to recommending installing pathos and numba when they're not installed.
+- [ ] set_smaller_than_parameter_link() to replace d_perp with d_perp_fraction, such that d_perp = d_perp_fraction * d_parallel.
+- [ ] Tissue segmentation reproduction using SMT kaden et al. 2015 
 
 Bugs:
 - [ ] catch for if optimization flag is off but no initial condition is given.
@@ -15,8 +17,6 @@ Issues for later:
 - [ ] peaks with corresponding peak intensities.
 - [ ] mu parameter ranges should not be constrained somehow.
 - [ ] Brute2Fine should estimate proper grid for mu instead of theta-phi grid in equal steps.
-- [ ] set_smaller_than_parameter_link() to replace d_perp with d_perp_fraction, such that d_perp = d_perp_fraction * d_parallel.
-- [ ] Tissue segmentation reproduction using SMT kaden et al. 2015 
 - [ ] function "print_relevant_references" that can model-dependently print the references that are related with the current model composition.
 - [ ] put fetch_verdict function to load verdict data and scheme
 - [ ] l0.5-norm for mix as in (Zhu, Xinghua, et al. "Model selection and estimation of multi-compartment models in diffusion MRI with a Rician noise model." IPMI. 2013.).
