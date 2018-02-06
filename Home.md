@@ -5,6 +5,7 @@ Improvements to make:
 - [ ] tests for loading all saved data sets and schemes
 - [ ] check parameter initial guess None versus nan.
 - [ ] let dipy-csd be the first spherical mean FOD optimizer in FittedMultiCompartmentSphericalMeanModel.
+- [ ] add warning upon creating compartment model to recommending installing pathos and numba when they're not installed.
 
 Bugs:
 - [ ] catch for if optimization flag is off but no initial condition is given.
