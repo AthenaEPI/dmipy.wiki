@@ -1,16 +1,19 @@
 Welcome to the microstruktur wiki!
 
 Improvements to make:
-- [ ] Test optimizers
-- [ ] peaks with corresponding peak intensities.
-- [ ] mu parameter ranges should not be constrained somehow.
+- [ ] Test mix with single compartment
+- [ ] tests for loading all saved data sets and schemes
 - [ ] check parameter initial guess None versus nan.
-- [ ] Brute2Fine should estimate proper grid for mu instead of theta-phi grid in equal steps.
+- [ ] let dipy-csd be the first spherical mean FOD optimizer in FittedMultiCompartmentSphericalMeanModel.
 
 Bugs:
 - [ ] catch for if optimization flag is off but no initial condition is given.
 
 Issues for later:
+- [ ] psi brute optimization should take into account that it's circular.
+- [ ] peaks with corresponding peak intensities.
+- [ ] mu parameter ranges should not be constrained somehow.
+- [ ] Brute2Fine should estimate proper grid for mu instead of theta-phi grid in equal steps.
 - [ ] set_smaller_than_parameter_link() to replace d_perp with d_perp_fraction, such that d_perp = d_perp_fraction * d_parallel.
 - [ ] Tissue segmentation reproduction using SMT kaden et al. 2015 
 - [ ] function "print_relevant_references" that can model-dependently print the references that are related with the current model composition.
