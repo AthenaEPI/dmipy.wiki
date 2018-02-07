@@ -2,17 +2,15 @@ Welcome to the microstruktur wiki!
 
 Improvements to make:
 - [ ] Test mix with single compartment
-- [ ] tests for loading all saved data sets and schemes
 - [ ] check parameter initial guess None versus nan.
-- [ ] let dipy-csd be the first spherical mean FOD optimizer in FittedMultiCompartmentSphericalMeanModel.
 - [ ] add warning upon creating compartment model to recommending installing pathos and numba when they're not installed.
-- [ ] set_smaller_than_parameter_link() to replace d_perp with d_perp_fraction, such that d_perp = d_perp_fraction * d_parallel.
-- [ ] Tissue segmentation reproduction using SMT kaden et al. 2015 
+- [ ] add example for set_fractional_parameter.
 
 Bugs:
 - [ ] catch for if optimization flag is off but no initial condition is given.
 
 Issues for later:
+- [ ] let dipy-csd be the first spherical mean FOD optimizer in FittedMultiCompartmentSphericalMeanModel.
 - [ ] psi brute optimization should take into account that it's circular.
 - [ ] peaks with corresponding peak intensities.
 - [ ] mu parameter ranges should not be constrained somehow.
