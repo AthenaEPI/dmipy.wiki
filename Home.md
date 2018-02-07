@@ -4,6 +4,7 @@ Improvements to make:
 - [ ] checks that input models are of the right type. spherical distributions not in spherical mean. 
 - [ ] gamma distribution has to check parameter_types now.
 - [ ] remove spherical_mean_ check in multicompartmentmodel.
+- [ ] fix tests that use old spherical mean models.
 - [ ] Test mix with single compartment
 - [ ] check parameter initial guess None versus nan.
 - [ ] add example for set_fractional_parameter.
