@@ -8,6 +8,7 @@ Improvements to make:
 - [ ] Test mix with single compartment
 - [ ] check parameter initial guess None versus nan.
 - [ ] add example for set_fractional_parameter.
+- [ ] remove example with dti cascading and end at reference noddi-bingham.
 
 Bugs:
 - [ ] catch for if optimization flag is off but no initial condition is given.
