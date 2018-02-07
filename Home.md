@@ -3,7 +3,6 @@ Welcome to the microstruktur wiki!
 Improvements to make:
 - [ ] Test mix with single compartment
 - [ ] check parameter initial guess None versus nan.
-- [ ] add warning upon creating compartment model to recommending installing pathos and numba when they're not installed.
 - [ ] add example for set_fractional_parameter.
 
 Bugs:
