@@ -1,6 +1,7 @@
 Welcome to the microstruktur wiki!
 
 Improvements to make:
+- [ ] add warning on top of axcaliber example that it takes a long time.
 - [ ] add _model_type of ['compartment_model', 'spherical_distributed_model', 'spatially_distributed_model']
 - [ ] add _parameter_types ['normal', 'plane', 'cylinder', 'sphere'] that cascades just like parameter_ranges.
 - [ ] Test mix with single compartment
