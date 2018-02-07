@@ -1,8 +1,7 @@
 Welcome to the microstruktur wiki!
 
 Improvements to make:
-- [ ] add _model_type of ['compartment_model', 'spherical_distributed_model', 'spatially_distributed_model']
-- [ ] add _parameter_types ['normal', 'plane', 'cylinder', 'sphere'] that cascades just like parameter_ranges.
+- [ ] checks that input models are of the right type. spherical distributions not in spherical mean. 
 - [ ] Test mix with single compartment
 - [ ] check parameter initial guess None versus nan.
 - [ ] add example for set_fractional_parameter.
