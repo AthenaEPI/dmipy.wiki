@@ -2,8 +2,6 @@ Welcome to the microstruktur wiki!
 
 Improvements to make:
 - [ ] checks that input models are of the right type. MultiCompartmentSphericalMeanModel cannot take Spherical Distributions or NRM models. Spherical distribution can only take compartment- and spatial distributed model, not NMR. Spatial Distributed model can take compartment, spherical and NMR model, but not a combination. MultiCompartmentModel can take combinations of Spherical/Spatial distributed and compartment models, or only NMR model, but not a combination of those two categories.
-- [ ] Spatial distribution should also have plane normalization.
-- [ ] gamma distribution has to check parameter_types now.
 - [ ] add test for fitted model functions.
 - [ ] update hcp example with hcp subject numbers
 - [ ] Test mix with single compartment
