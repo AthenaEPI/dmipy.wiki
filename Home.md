@@ -12,6 +12,7 @@ Improvements to make:
 - [ ] add example for set_fractional_parameter.
 - [ ] remove example with dti cascading and end at reference noddi-bingham.
 - [ ] add time estimate for all examples and close issue.
+- [ ] error warning when mix is used while tortuosity in MultiCompartmentModel level.
 
 Bugs:
 - [ ] catch for if optimization flag is off but no initial condition is given.
