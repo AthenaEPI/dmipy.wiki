@@ -7,6 +7,7 @@ Improvements to make:
 - [ ] remove spherical_mean_ check in multicompartmentmodel.
 - [ ] fix tests that use old spherical mean models.
 - [ ] add test for fitted model functions.
+- [ ] update hcp example with hcp subject numbers
 - [ ] Test mix with single compartment
 - [ ] check parameter initial guess None versus nan.
 - [ ] add example for set_fractional_parameter.
