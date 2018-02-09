@@ -3,6 +3,7 @@ Welcome to the microstruktur wiki!
 Improvements to make:
 - [ ] check parameter initial guess None versus nan.
 - [ ] dispersed distriuted is not equal to distributed dispersed at the moment...
+- [ ] spherical mean of gamma distributed
 
 Bugs:
 - [ ] catch for if optimization flag is off but no initial condition is given.
