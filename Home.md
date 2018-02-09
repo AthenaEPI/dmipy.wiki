@@ -2,7 +2,6 @@ Welcome to the microstruktur wiki!
 
 Improvements to make:
 - [ ] check parameter initial guess None versus nan.
-- [ ] error warning when mix is used while tortuosity in MultiCompartmentModel level.
 
 Bugs:
 - [ ] catch for if optimization flag is off but no initial condition is given.
