@@ -4,6 +4,7 @@ Improvements to make:
 - [ ] check parameter initial guess None versus nan.
 - [ ] dispersed distriuted is not equal to distributed dispersed at the moment...
 - [ ] spherical mean of gamma distributed
+- [ ] separate distributions from parameter links tutorial
 
 Bugs:
 - [ ] catch for if optimization flag is off but no initial condition is given.
