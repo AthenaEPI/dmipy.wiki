@@ -2,8 +2,6 @@ Welcome to the microstruktur wiki!
 
 Improvements to make:
 - [ ] check parameter initial guess None versus nan.
-- [ ] remove example with dti cascading and end at reference noddi-bingham.
-- [ ] add time estimate for all examples and close issue.
 - [ ] error warning when mix is used while tortuosity in MultiCompartmentModel level.
 
 Bugs:
