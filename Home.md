@@ -3,7 +3,7 @@ Welcome to the microstruktur wiki!
 Improvements to make:
 - [ ] check parameter initial guess None versus nan.
 - [ ] dispersed distriuted is not equal to distributed dispersed at the moment...
-- [ ] spherical mean of gamma distributed
+- [ ] spherical mean of gamma distributed C3 diameter. C2 and C4 are fine.
 - [ ] separate distributions from parameter links tutorial
 
 Bugs:
