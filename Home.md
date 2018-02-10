@@ -2,7 +2,7 @@ Welcome to the microstruktur wiki!
 
 Improvements to make:
 - [ ] check parameter initial guess None versus nan.
-- [ ] spherical mean of gamma distributed C3 diameter. C2 and C4 are fine.
+- [ ] spherical mean of gamma distributed C3 and C4, C2 is fine. Could be number of basis functions?
 - [ ] separate distributions from parameter links tutorial
 
 Bugs:
