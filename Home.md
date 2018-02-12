@@ -1,6 +1,7 @@
 Welcome to the microstruktur wiki!
 
 Improvements to make:
+- [ ] make binghamdispersed test shorter.
 - [ ] check parameter initial guess None versus nan.
 - [ ] set custom parameter link and set custom replaced parameter.
 
