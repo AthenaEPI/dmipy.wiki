@@ -3,12 +3,13 @@ Welcome to the microstruktur wiki!
 Improvements to make:
 - [ ] check parameter initial guess None versus nan.
 - [ ] set custom parameter link and set custom replaced parameter.
+- [ ] rewrite mix more clearly with one if for Nmodels. Especially in stochastic_cost_function.
 
 Bugs:
 - [ ] catch for if optimization flag is off but no initial condition is given.
 
 Issues for later:
-- [ ] let dipy-csd be the first spherical mean FOD optimizer in FittedMultiCompartmentSphericalMeanModel.
+- [ ] let tournier07-csd be the first spherical mean FOD optimizer in FittedMultiCompartmentSphericalMeanModel.
 - [ ] psi brute optimization should take into account that it's circular.
 - [ ] peaks with corresponding peak intensities.
 - [ ] mu parameter ranges should not be constrained somehow.
