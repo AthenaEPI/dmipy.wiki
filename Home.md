@@ -4,6 +4,7 @@ Improvements to make:
 - [ ] check parameter initial guess None versus nan.
 - [ ] set custom parameter link and set custom replaced parameter.
 - [ ] rewrite mix more clearly with one if for Nmodels. Especially in stochastic_cost_function.
+- [ ] fixing volume fractions should be all fixed or none fixed for first version.
 
 Bugs:
 - [ ] catch for if optimization flag is off but no initial condition is given.
