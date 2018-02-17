@@ -1,9 +1,9 @@
 Welcome to the microstruktur wiki!
 
 Improvements to make:
-- [ ] check parameter initial guess None versus nan.
 - [ ] set custom parameter link and set custom replaced parameter.
 - [ ] rewrite mix more clearly with one if for Nmodels. Especially in stochastic_cost_function.
+- [ ] fod optimizer cannot replay optimization parameters now.
 
 Bugs:
 - [ ] catch for if optimization flag is off but no initial condition is given.
