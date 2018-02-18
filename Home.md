@@ -4,6 +4,7 @@ Improvements to make:
 - [ ] set custom parameter link and set custom replaced parameter.
 - [ ] rewrite mix more clearly with one if for Nmodels. Especially in stochastic_cost_function.
 - [ ] fod optimizer cannot replay custom parameters now.
+- [ ] rotational_harmonics acquisition scheme as one big predefined scheme inside a regular acquisition_scheme instance. To be used to avoid calling the bottom functions for every shell, but instead call all of the same measurements at once and then do the rotational harmonics processing inside distributed_models.
 
 Bugs:
 - [ ] catch for if optimization flag is off but no initial condition is given.
