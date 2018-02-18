@@ -4,6 +4,7 @@ Improvements to make:
 - [ ] set custom parameter link and set custom replaced parameter.
 - [ ] fod optimizer cannot replay custom parameters now.
 - [ ] rotational_harmonics acquisition scheme as one big predefined scheme inside a regular acquisition_scheme instance. To be used to avoid calling the bottom functions for every shell, but instead call all of the same measurements at once and then do the rotational harmonics processing inside distributed_models.
+- [ ] wrapper around fod optimizer to make the option more clear. fod optimizer instance should only have FOD parameters and regular solver options, the rest should be hidden.
 
 Bugs:
 - [ ] catch for if optimization flag is off but no initial condition is given.
