@@ -1,10 +1,12 @@
 Welcome to the microstruktur wiki!
 
 Improvements to make:
-- [ ] set custom parameter link and set custom replaced parameter.
+- [ ] set custom parameter link and set custom replaced parameter. make parameter link a list of 4, and an optimized parameter a list of 5, with the last item being the name appendix for the optimized parameter.
 - [ ] fod optimizer cannot replay custom parameters now.
 - [ ] rotational_harmonics acquisition scheme as one big predefined scheme inside a regular acquisition_scheme instance. To be used to avoid calling the bottom functions for every shell, but instead call all of the same measurements at once and then do the rotational harmonics processing inside distributed_models.
 - [ ] wrapper around fod optimizer to make the option more clear. fod optimizer instance should only have FOD parameters and regular solver options, the rest should be hidden.
+- [ ] stejskal tanner plane and capped cylinder.
+- [ ] van gelderen plane, sphere and capped cylinder
 
 Bugs:
 - [ ] catch for if optimization flag is off but no initial condition is given.
