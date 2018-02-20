@@ -5,7 +5,7 @@ Improvements to make:
 - [ ] fitted_and_linked_parameters to fitted model instance.
 - [ ] fod optimizer cannot replay custom parameters now.
 - [ ] wrapper around fod optimizer to make the option more clear. fod optimizer instance should only have FOD parameters and regular solver options, the rest should be hidden.
-- [ ] parameters that were given as initial guess and are not optimized should be passed as arguments to the optimizer instead of being parameters with bounds around the fixed value. Should speed up as no derivatives are calculated for those parameters anymore.
+- [ ] still fix brute2fine fixed parameters.
 - [ ] stejskal tanner plane and capped cylinder.
 - [ ] van gelderen plane, sphere and capped cylinder
 - [ ] separate parameters links in separate python file in utils.
