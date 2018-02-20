@@ -11,6 +11,9 @@ Improvements to make:
 - [ ] van gelderen plane, sphere and capped cylinder
 - [ ] separate parameters links in separate python file in utils.
 - [ ] rename soderman to steyskaltanner?
+- [ ] test if input for fixed_parameter is float
+- [ ] rewrite docs for DD1
+- [ ] ideally fixed parameter should be able to take floats or arrays of size data.
 
 Bugs:
 - [ ] catch for if optimization flag is off but no initial condition is given.
