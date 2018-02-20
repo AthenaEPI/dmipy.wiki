@@ -28,7 +28,6 @@ Issues for later:
 - [ ] visualize model using graph nodes from optimized parameters -> linked / preset parameters -> input for models -> combined signal. dask uses http://www.graphviz.org/.
 - [ ] Implement sparse dictionary fitting using http://spams-devel.gforge.inria.fr/ as in AMICO.
 - [ ] deep q-space learning Golkov et al. https://sci-hub.tw/10.1109/TMI.2016.2551324
-- [ ] MultiObjectiveMultiCompartmentModel that takes different models that fit different data sets but have linked parameters. Function call should be momc = MultiObjectiveMultiCompartmentModel(models=[model1, model2], parameter_links=[parameter_links]), and then momc.fit(data=[data1, data2], options).
 - [ ] Analytic gradients in optimization.
 - [ ] Bingham is currently normalized using spherical mean instead of analytically. The implementation of the generalized hyperconfluent function of Matrix argument is required, see http://www-math.mit.edu/~plamen/files/hyper.pdf. This is also of consequence for closed form watson/bingham dispersed stick implementations, see Appendix A in https://sci-hub.io/10.1016/j.neuroimage.2012.01.056.
 - [ ] directly estimate bingham / watson in spherical harmonics https://arxiv.org/pdf/1501.04395.pdf
