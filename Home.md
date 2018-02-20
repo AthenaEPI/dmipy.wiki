@@ -8,6 +8,7 @@ Improvements to make:
 - [ ] parameters that were given as initial guess and are not optimized should be passed as arguments to the optimizer instead of being parameters with bounds around the fixed value. Should speed up as no derivatives are calculated for those parameters anymore.
 - [ ] stejskal tanner plane and capped cylinder.
 - [ ] van gelderen plane, sphere and capped cylinder
+- [ ] separate parameters links in separate python file in utils.
 
 Bugs:
 - [ ] catch for if optimization flag is off but no initial condition is given.
