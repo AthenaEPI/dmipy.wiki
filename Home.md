@@ -9,6 +9,7 @@ Improvements to make:
 - [ ] stejskal tanner plane and capped cylinder.
 - [ ] van gelderen plane, sphere and capped cylinder
 - [ ] separate parameters links in separate python file in utils.
+- [ ] rename soderman to steyskaltanner?
 
 Bugs:
 - [ ] catch for if optimization flag is off but no initial condition is given.
