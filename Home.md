@@ -7,7 +7,7 @@ Improvements to make:
 - [ ] fod optimizer cannot replay custom parameters now.
 - [ ] wrapper around fod optimizer to make the option more clear. fod optimizer instance should only have FOD parameters and regular solver options, the rest should be hidden.
 - [ ] still fix brute2fine fixed parameters.
-- [ ] stejskal tanner plane and capped cylinder.
+- [ ] callaghan sphere
 - [ ] van gelderen plane, sphere and capped cylinder
 - [ ] separate parameters links in separate python file in utils.
 - [ ] rename soderman to steyskaltanner?
