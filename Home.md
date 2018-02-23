@@ -8,7 +8,7 @@ Improvements to make:
 - [ ] wrapper around fod optimizer to make the option more clear. fod optimizer instance should only have FOD parameters and regular solver options, the rest should be hidden.
 - [ ] still fix brute2fine fixed parameters.
 - [ ] callaghan sphere
-- [ ] van gelderen plane, sphere and capped cylinder
+- [ ] van gelderen plane and capped cylinder
 - [ ] separate parameters links in separate python file in utils.
 - [ ] rename soderman to steyskaltanner?
 - [ ] test if input for fixed_parameter is float
