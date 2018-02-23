@@ -40,4 +40,3 @@ Issues for later:
 ### Examples not to be included in first version
 - AxCaliber in presence of axon dispersion [unpublished but similar to Zhang at al. 2010]
 - AxCaliber with restricted extra-axonal diffusion [Burcaw et al. 2015]
-- MC-SMT with restricted extra-axonal diffusion [unpublished]
