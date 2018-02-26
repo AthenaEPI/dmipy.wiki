@@ -27,7 +27,6 @@ Issues for later:
 - [ ] mu parameter ranges should not be constrained somehow.
 - [ ] Brute2Fine should estimate proper grid for mu instead of theta-phi grid in equal steps.
 - [ ] function "print_relevant_references" that can model-dependently print the references that are related with the current model composition.
-- [ ] put fetch_verdict function to load verdict data and scheme
 - [ ] l0.5-norm for mix as in (Zhu, Xinghua, et al. "Model selection and estimation of multi-compartment models in diffusion MRI with a Rician noise model." IPMI. 2013.).
 - [ ] find optimal parameters for Ns and NSpherePoints for arbitrary model setup.
 - [ ] make bingham and watson both sh-order and sphere dependent (so less points are sampled at lower sh-orders)
