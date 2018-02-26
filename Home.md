@@ -1,7 +1,6 @@
 Welcome to the microstruktur wiki!
 
 Improvements to make:
-- [ ] make already fixed parameter warning into a real ValueError.
 - [ ] mix doesn't work with fod optimization.
 - [ ] bug when only one voxel is fitted and then fod_optimizer is called.
 - [ ] set custom parameter link and set custom replaced parameter. make parameter link a list of 4, and an optimized parameter a list of 5, with the last item being the name appendix for the optimized parameter.
@@ -13,7 +12,6 @@ Improvements to make:
 - [ ] van gelderen plane and capped cylinder
 - [ ] separate parameters links in separate python file in utils.
 - [ ] rename soderman to steyskaltanner?
-- [ ] test if input for fixed_parameter is float
 - [ ] rewrite docs for DD1
 - [ ] ideally fixed parameter should be able to take floats or arrays of size data.
 
