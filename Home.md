@@ -1,8 +1,6 @@
 Welcome to the microstruktur wiki!
 
 Improvements to make:
-- [ ] mix doesn't work with fod optimization.
-- [ ] bug when only one voxel is fitted and then fod_optimizer is called.
 - [ ] set custom parameter link and set custom replaced parameter. make parameter link a list of 4, and an optimized parameter a list of 5, with the last item being the name appendix for the optimized parameter.
 - [ ] fitted_and_linked_parameters to fitted model instance.
 - [ ] fod optimizer cannot replay custom parameters now.
