@@ -3,7 +3,6 @@ Welcome to the microstruktur wiki!
 Improvements to make:
 - [ ] huge diameters gives NA signal attenuation without error message.
 - [ ] add print_model_summary function. Should output model composition and parameter optimization settings. 
-- [ ] singular matrix when fitted 2 compartment mcmdi fods to hcp data
 - [ ] set custom parameter link and set custom replaced parameter. make parameter link a list of 4, and an optimized parameter a list of 5, with the last item being the name appendix for the optimized parameter.
 - [ ] fod optimizer cannot replay custom parameters now.
 - [ ] wrapper around fod optimizer to make the option more clear. fod optimizer instance should only have FOD parameters and regular solver options, the rest should be hidden.
