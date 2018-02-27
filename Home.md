@@ -1,6 +1,7 @@
 Welcome to the microstruktur wiki!
 
 Improvements to make:
+- [ ] add print_model_summary function. Should output model composition and parameter optimization settings. 
 - [ ] singular matrix when fitted 2 compartment mcmdi fods to hcp data
 - [ ] set custom parameter link and set custom replaced parameter. make parameter link a list of 4, and an optimized parameter a list of 5, with the last item being the name appendix for the optimized parameter.
 - [ ] fod optimizer cannot replay custom parameters now.
