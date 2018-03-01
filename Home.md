@@ -12,7 +12,6 @@ Improvements to make:
 - [ ] separate parameters links in separate python file in utils.
 - [ ] rename soderman to steyskaltanner?
 - [ ] rewrite docs for DD1
-- [ ] ideally fixed parameter should be able to take floats or arrays of size data.
 - [ ] mc_model.add_model(model) function to add model to already existing model?
 - [ ] restricted zeppelin to temporal zeppelin
 
