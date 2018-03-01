@@ -38,5 +38,4 @@ Issues for later:
 - [ ] Implement Matrix-Variate Distribution models and DIAMOND (Scherrer).
 - [ ] Implement Spherical harmonics as a non-parametric density for micro-environments. 
 ### Examples not to be included in first version
-- AxCaliber in presence of axon dispersion [unpublished but similar to Zhang at al. 2010]
 - AxCaliber with restricted extra-axonal diffusion [Burcaw et al. 2015]
