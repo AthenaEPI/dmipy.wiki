@@ -13,7 +13,8 @@ Improvements to make:
 - [ ] rename soderman to steyskaltanner?
 - [ ] rewrite docs for DD1
 - [ ] ideally fixed parameter should be able to take floats or arrays of size data.
-- [ ] mc_model.add_model(model) function to add model to already existing model? 
+- [ ] mc_model.add_model(model) function to add model to already existing model?
+- [ ] restricted zeppelin to temporal zeppelin
 
 Bugs:
 - [ ] catch for if optimization flag is off but no initial condition is given.
