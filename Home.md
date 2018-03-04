@@ -9,7 +9,6 @@ Improvements to make:
 - [ ] callaghan sphere
 - [ ] van gelderen plane and capped cylinder
 - [ ] separate parameters links in separate python file in utils.
-- [ ] rename soderman to steyskaltanner?
 - [ ] rewrite docs for DD1
 - [ ] Spherical harmonics should always check thst all non linear parameters are fixed. 
 
