@@ -12,6 +12,7 @@ Improvements to make:
 - [ ] separate parameters links in separate python file in utils.
 - [ ] rewrite docs for DD1
 - [ ] Spherical harmonics should always check thst all non linear parameters are fixed. 
+- [ ] spherical harmonics should check if there is at least one model with mu.
 
 Bugs:
 - [ ] catch for if optimization flag is off but no initial condition is given.
