@@ -1,6 +1,7 @@
 Welcome to the microstruktur wiki!
 
 Improvements to make:
+- [ ] correction for optimization bounds means all the mu parameter ranges must now also be corrected!!
 - [ ] spherical mean model explanation should include astro-models.
 - [ ] fitting does not give error if there is no b0.
 - [ ] ODI and beta_fraction are optimization parameters. The flags to do this should be included in the call for the Watson/BinghamDistributedModel. i.e. if these are turned off they use the regular kappa/beta parameters.
