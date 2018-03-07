@@ -17,9 +17,6 @@ Improvements to make:
 - [ ] Spherical harmonics should always check thst all non linear parameters are fixed. 
 - [ ] spherical harmonics should check if there is at least one model with mu.
 
-Bugs:
-- [ ] catch for if optimization flag is off but no initial condition is given.
-
 Issues for later:
 - [ ] let tournier07-csd be the first spherical mean FOD optimizer in FittedMultiCompartmentSphericalMeanModel.
 - [ ] psi brute optimization should take into account that it's circular.
