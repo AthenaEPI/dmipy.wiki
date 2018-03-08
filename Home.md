@@ -17,9 +17,9 @@ Improvements to make:
 - [ ] rewrite docs for DD1
 - [ ] Spherical harmonics should always check thst all non linear parameters are fixed. 
 - [ ] spherical harmonics should check if there is at least one model with mu.
+- [ ] let tournier07-csd be the first FOD optimizer in cvxpy.
 
 Issues for later:
-- [ ] let tournier07-csd be the first spherical mean FOD optimizer in FittedMultiCompartmentSphericalMeanModel.
 - [ ] psi brute optimization should take into account that it's circular.
 - [ ] peaks with corresponding peak intensities.
 - [ ] mu parameter ranges should not be constrained somehow.
