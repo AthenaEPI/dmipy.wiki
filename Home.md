@@ -17,7 +17,7 @@ Improvements to make:
 - [ ] rewrite docs for DD1
 - [ ] Spherical harmonics should always check thst all non linear parameters are fixed. 
 - [ ] spherical harmonics should check if there is at least one model with mu.
-- [ ] cvxpy_general_csd to be default cvxpy solver for fods.
+- [ ] cvxpy_universal_csd to be default cvxpy solver for fods.
 
 Issues for later:
 - [ ] psi brute optimization should take into account that it's circular.
