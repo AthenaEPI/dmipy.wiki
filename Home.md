@@ -1,6 +1,7 @@
 Welcome to the microstruktur wiki!
 
 Improvements to make:
+- when you did a search and replace to put parentheses around the prints you left the .format out
 - [ ] pathos somehow broke with gamma distributions...
 - [ ] spherical mean model explanation should include astro-models.
 - [ ] fitting does not give error if there is no b0.
