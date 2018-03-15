@@ -1,7 +1,7 @@
 Welcome to the microstruktur wiki!
 
 Improvements to make:
-- [ ] dhollander16 to return model-free rh coefficient models.
+- [ ] dhollander16 to return model-free rh coefficient models, possibly using tax14 calibration for wm voxels.
 - [ ] remove spherical harmonics dependency on dipy. only depend on visualization ondipy.
 - [ ] when you did a search and replace to put parentheses around the prints you left the .format out. Add test that does the print_acquisition_summary to catch this in the future.
 - [ ] spherical mean model explanation should include astro-models.
