@@ -2,6 +2,8 @@ Welcome to the microstruktur wiki!
 
 Improvements to make:
 - [ ] CSD, when response function is static precompute the prepared rotational harmonics upon optimizer instantialization.
+- [ ] implement classical multi-shell single-model optimizer for CSD alla Tournier 2007. Check equivalent (or very similar) solutions with cvxpy implementation.
+- [ ] The general-purpose csd optimizer should be a hybrid between classical and cvxpy optimizers. If there is only one model (or volume fractions are fixed for multiple models), the optimization should use the faster classical optimization. If also volume fractions must be optimizer, then the cvxpy solver should be used.
 - [ ] dhollander16 to return model-free rh coefficient models, possibly using tax14 calibration for wm voxels.
 - [ ] remove spherical harmonics dependency on dipy. only depend on visualization ondipy.
 - [ ] when you did a search and replace to put parentheses around the prints you left the .format out. Add test that does the print_acquisition_summary to catch this in the future.
