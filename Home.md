@@ -31,4 +31,3 @@ Issues for later:
 - [ ] Bingham is currently normalized using spherical mean instead of analytically. The implementation of the generalized hyperconfluent function of Matrix argument is required, see http://www-math.mit.edu/~plamen/files/hyper.pdf. This is also of consequence for closed form watson/bingham dispersed stick implementations, see Appendix A in https://sci-hub.io/10.1016/j.neuroimage.2012.01.056.
 - [ ] directly estimate bingham / watson in spherical harmonics https://arxiv.org/pdf/1501.04395.pdf
 - [ ] Implement Matrix-Variate Distribution models and DIAMOND (Scherrer).
-- [ ] Implement Spherical harmonics as a non-parametric density for micro-environments. 
